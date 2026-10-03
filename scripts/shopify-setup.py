@@ -24,6 +24,7 @@ Tiers mirror lib/pricing.ts — keep the two in sync.
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -46,16 +47,23 @@ PLAN_GROUP_NAME = "AI Change Radar — monthly brief"
 def api(path, payload):
     url = f"https://{STORE_DOMAIN}/admin/api/{API_VERSION}{path}"
     data = json.dumps(payload).encode("utf-8")
-    request = urllib.request.Request(url, data=data, method="POST")
-    request.add_header("Accept", "application/json")
-    request.add_header("Content-Type", "application/json")
-    add_surrogate_to_request(request, CREDENTIAL_NAME, allowed_hosts=(STORE_DOMAIN,))
-    try:
-        with urllib.request.urlopen(request, timeout=60) as response:
-            return read_json_response(response)
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"Shopify API POST {path} -> HTTP {exc.code}: {detail}")
+    last_exc = None
+    for attempt in range(3):
+        request = urllib.request.Request(url, data=data, method="POST")
+        request.add_header("Accept", "application/json")
+        request.add_header("Content-Type", "application/json")
+        add_surrogate_to_request(request, CREDENTIAL_NAME, allowed_hosts=(STORE_DOMAIN,))
+        try:
+            with urllib.request.urlopen(request, timeout=120) as response:
+                return read_json_response(response)
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace")
+            raise RuntimeError(f"Shopify API POST {path} -> HTTP {exc.code}: {detail}")
+        except (urllib.error.URLError, TimeoutError) as exc:
+            last_exc = exc
+            print(f"  (network timeout, retry {attempt + 1}/3)", file=sys.stderr)
+            time.sleep(3)
+    raise RuntimeError(f"Shopify API POST {path} failed after retries: {last_exc}")
 
 
 def gql(query, variables=None):
@@ -134,7 +142,6 @@ def ensure_plan_group(product_ids):
                 "sellingPlansToCreate": [
                     {
                         "name": "Monthly subscription",
-                        "merchantCode": "monthly",
                         "options": ["Monthly"],
                         "category": "SUBSCRIPTION",
                         "billingPolicy": {"recurring": {"interval": "MONTH", "intervalCount": 1}},

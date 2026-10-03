@@ -50,8 +50,10 @@ npm run build   # production build
 
 ## Status
 
-Front-end live on Vercel. Checkout wiring built and smoke-tested end-to-end
-with test config. Pending: My Store 7 connection (domain + Admin API token),
-then run `scripts/shopify-setup.py`, set the two env values it prints, and
-checkout goes fully live. After that: live source fetchers + scheduled
-Monday delivery job.
+Front-end live on Vercel. Shopify connected 2026-10-03: Axiom Zeta
+Innovations store (`vercel-store-6dd88052-wz1ceau0.myshopify.com`) — the
+three tier products and the monthly subscription selling plan were created
+by `scripts/shopify-setup.py`, and `SHOPIFY_STORE_DOMAIN` +
+`SHOPIFY_TIER_MAP` are set in the Vercel project, so onboarding now
+redirects to real Shopify hosted checkout. Remaining: live source
+fetchers + scheduled Monday delivery job.
