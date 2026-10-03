@@ -56,4 +56,8 @@ monthly subscription selling plan were created by
 `scripts/shopify-setup.py`, `SHOPIFY_STORE_DOMAIN` (= shop.aichangeradar.com)
 and `SHOPIFY_TIER_MAP` are set in the Vercel project, and onboarding
 redirects to branded Shopify hosted checkout (verified end-to-end).
-Remaining: live source fetchers + scheduled Monday delivery job.
+The radar pipeline (`npm run radar`) fetches the public sources in
+`lib/vendors.ts`, diffs them against snapshots, and writes candidate change
+items to `data/pipeline/queue.json` + the draft brief at
+`data/briefs/latest.json`; both render on the site (/brief, /owner).
+Remaining: scheduled Monday delivery.

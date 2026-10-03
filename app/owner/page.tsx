@@ -2,8 +2,12 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { SAMPLE_CHANGES, SEVERITY_LABEL, KIND_LABEL } from "@/lib/radar";
+import { PENDING_ITEMS, HAS_LIVE_QUEUE, LAST_RUN } from "@/lib/pipeline-data";
+import { SOURCE_CHECKS } from "@/lib/sources";
 import { TIERS } from "@/lib/pricing";
 import { loadLocalOnboardings, type OnboardingSubmission } from "@/lib/commerce";
+
+const QUEUE = HAS_LIVE_QUEUE ? PENDING_ITEMS : SAMPLE_CHANGES;
 
 interface DemoSub {
   company: string;
@@ -22,7 +26,7 @@ const DEMO_SUBS: DemoSub[] = [
 
 export default function OwnerPage() {
   const [included, setIncluded] = useState<Record<string, boolean>>(
-    Object.fromEntries(SAMPLE_CHANGES.map((c) => [c.id, true])),
+    Object.fromEntries(QUEUE.map((c) => [c.id, true])),
   );
   const [queued, setQueued] = useState(false);
   const [localSubs, setLocalSubs] = useState<OnboardingSubmission[]>([]);
@@ -32,7 +36,7 @@ export default function OwnerPage() {
   }, []);
 
   const includedCount = useMemo(
-    () => SAMPLE_CHANGES.filter((c) => included[c.id]).length,
+    () => QUEUE.filter((c) => included[c.id]).length,
     [included],
   );
 
@@ -51,17 +55,21 @@ export default function OwnerPage() {
         <h2>This week's radar, before it ships</h2>
         <p className="sub">
           The low-oversight control room: review detected changes, approve the brief, and keep an eye on
-          subscribers. Demo data below — live data lands with the Shopify connection.
+          subscribers.{" "}
+          {HAS_LIVE_QUEUE ? "Reviewing live pipeline items below." : "Demo data below until the first live run."}
         </p>
 
         <div className="owner-grid">
           <div>
             <div className="card" style={{ marginBottom: 20 }}>
-              <h3>Detected changes — week of September 28</h3>
+              <h3>
+                Detected changes — {HAS_LIVE_QUEUE ? "live pipeline queue" : "week of September 28"}
+              </h3>
               <p style={{ color: "var(--muted)" }}>
-                {includedCount} of {SAMPLE_CHANGES.length} included in the next brief.
+                {includedCount} of {QUEUE.length} included in the next brief.
+                {HAS_LIVE_QUEUE && " Items are pending your review."}
               </p>
-              {SAMPLE_CHANGES.map((c) => (
+              {QUEUE.map((c) => (
                 <div key={c.id} className="brief-item" style={{ marginTop: 14 }}>
                   <div className="toggle-row">
                     <div className="brief-head" style={{ margin: 0 }}>
@@ -133,8 +141,8 @@ export default function OwnerPage() {
               </table>
               {localSubs.length === 0 && (
                 <p style={{ color: "var(--muted)", fontSize: "0.9rem", marginTop: 10 }}>
-                  New sign-ups from the onboarding flow appear here as “pending checkout” until Shopify is
-                  connected.
+                  New sign-ups from the onboarding flow appear here as “pending checkout” until their Shopify
+                  subscription activates.
                 </p>
               )}
             </div>
@@ -143,10 +151,17 @@ export default function OwnerPage() {
               <h3>Pipeline state</h3>
               <table className="subs">
                 <tbody>
-                  <tr><th>Source registry</th><td>Loaded — changelog, pricing, security, status feeds</td></tr>
-                  <tr><th>Detection</th><td>Demo items (live fetchers connect next)</td></tr>
+                  <tr><th>Source registry</th><td>{SOURCE_CHECKS.length} public changelog / pricing / security sources</td></tr>
+                  <tr>
+                    <th>Detection</th>
+                    <td>
+                      {LAST_RUN.ranAt
+                        ? `Last run ${new Date(LAST_RUN.ranAt).toLocaleDateString("en-US")} — ${LAST_RUN.sourcesOk}/${LAST_RUN.sourcesChecked} sources ok, ${LAST_RUN.newCandidates} new items`
+                        : "Not run yet (demo items shown)"}
+                    </td>
+                  </tr>
                   <tr><th>Brief composer</th><td>Draft → owner review → send</td></tr>
-                  <tr><th>Payments</th><td>Shopify — pending My Store 7 token</td></tr>
+                  <tr><th>Payments</th><td>Shopify — live (shop.aichangeradar.com)</td></tr>
                 </tbody>
               </table>
             </div>

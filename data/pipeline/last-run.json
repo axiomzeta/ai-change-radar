@@ -1,0 +1,55 @@
+{
+ "ranAt": "2026-10-03T15:44:01.452Z",
+ "durationMs": 18137,
+ "sourcesChecked": 56,
+ "sourcesOk": 45,
+ "sourcesFailed": [
+  {
+   "url": "https://openai.com/api/pricing/",
+   "reason": "HTTP 403"
+  },
+  {
+   "url": "https://x.ai/api",
+   "reason": "HTTP 403"
+  },
+  {
+   "url": "https://www.hubspot.com/product-updates",
+   "reason": "HTTP 403"
+  },
+  {
+   "url": "https://support.zendesk.com/hc/en-us/articles/4408835107104",
+   "reason": "HTTP 404"
+  },
+  {
+   "url": "https://helpx.adobe.com/firefly/whats-new.html",
+   "reason": "HTTP 403"
+  },
+  {
+   "url": "https://www.adobe.com/products/firefly/pricing.html",
+   "reason": "HTTP 404"
+  },
+  {
+   "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+   "reason": "HTTP 403"
+  },
+  {
+   "url": "https://www.midjourney.com/account/",
+   "reason": "HTTP 403"
+  },
+  {
+   "url": "https://www.canva.com/newsroom/",
+   "reason": "HTTP 403"
+  },
+  {
+   "url": "https://www.canva.com/pricing/",
+   "reason": "HTTP 403"
+  },
+  {
+   "url": "https://help.runwayml.com/hc/en-us/sections/16725724627219",
+   "reason": "HTTP 403"
+  }
+ ],
+ "pagesChanged": 0,
+ "newCandidates": 15,
+ "mode": "initial"
+}
