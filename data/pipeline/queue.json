@@ -3,19 +3,58 @@
   "origin": "initial-scan",
   "status": "pending",
   "item": {
+   "id": "chg-20261003-hubspot-ai-product-78e562",
+   "vendorId": "hubspot-ai",
+   "vendorName": "HubSpot Breeze AI",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "HubSpot ships a refreshed design and HubSpot context inside ChatGPT (September 2026 updates)",
+   "whatChanged": "September product updates include a refreshed HubSpot design, your HubSpot context now available inside ChatGPT (OpenAI's Small Business Collection), Contracts opened to your wider tech stack, and connector updates for Claude and the remote MCP server.",
+   "whoIsAffected": "Teams using HubSpot Breeze AI day to day.",
+   "nextStep": "Skim the September update list; the ChatGPT context link is worth testing if your team uses both tools.",
+   "sourceUrl": "https://www.hubspot.com/product-updates",
+   "sourceLabel": "HubSpot Breeze AI changelog page",
+   "detectedAt": "2026-10-03"
+  },
+  "polished": true
+ },
+ {
+  "origin": "initial-scan",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261003-midjourney-product-c6fe44",
+   "vendorId": "midjourney",
+   "vendorName": "Midjourney",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Midjourney V8.2 is now the default (released July 24, 2026)",
+   "whatChanged": "V8.2 focuses on aesthetics, image quality, and Personalization, and introduces the new Edit Model, replacing Omni Reference, Character Reference, and the Retexture tool. HD images cost 1.3 GPU-minutes versus 0.8 for SD.",
+   "whoIsAffected": "Teams using Midjourney day to day.",
+   "nextStep": "Expect output style to shift; re-test your go-to prompts before client work.",
+   "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+   "sourceLabel": "Midjourney changelog page",
+   "detectedAt": "2026-10-03"
+  },
+  "polished": true
+ },
+ {
+  "origin": "initial-scan",
+  "status": "pending",
+  "item": {
    "id": "chg-20261003-openai-security-8bf644",
    "vendorId": "openai",
    "vendorName": "OpenAI",
    "kind": "security",
    "severity": "note",
-   "headline": "OpenAI's most recent SOC2 Report covers the period of January 1, 2025 to June 30, 2025 and is now available for viewing on the ChatGPT…",
-   "whatChanged": "We are proud to share that this report covered controls relevant to the Security, Availability, Confidentiality, and Privacy Trust Services Criteria for the API Platform, ChatGPT Enterprise, ChatGPT Edu, and ChatGPT Team. Customers with active trust.openai.com accounts can access the latest report under \"Documents.\"",
+   "headline": "OpenAI publishes its latest SOC 2 report (covering Jan 1 – Jun 30, 2025)",
+   "whatChanged": "The report covers Security, Availability, Confidentiality, and Privacy controls for the API Platform, ChatGPT Enterprise, ChatGPT Edu, and ChatGPT Team. Customers with active trust.openai.com accounts can download it under Documents.",
    "whoIsAffected": "OpenAI admins and whoever owns security/compliance.",
-   "nextStep": "Read the OpenAI security note and confirm your settings still match your policy.",
+   "nextStep": "Download it for your compliance file if you rely on OpenAI at work; otherwise no action needed.",
    "sourceUrl": "https://trust.openai.com/",
    "sourceLabel": "OpenAI security page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -26,14 +65,15 @@
    "vendorName": "OpenAI",
    "kind": "product",
    "severity": "fyi",
-   "headline": "Standard pricing is $5 per 1M input tokens, $0.50 per 1M cached input tokens, and $25 per 1M output tokens. Billing begins on October 5,…",
-   "whatChanged": "Released GPT-6 Astra , our most capable model, built for the hardest end-to-end work. Use GPT-6 Astra for reasoning, coding, computer use, research, and document creation. It combines these capabilities to carry complex tasks from an initial request to a finished result, using the context and tools you provide.",
+   "headline": "OpenAI released GPT-6 Astra; standard pricing $5 per 1M input tokens",
+   "whatChanged": "GPT-6 Astra is positioned for reasoning, coding, computer use, research, and document creation, carrying tasks from request to finished result. Standard pricing is $5 per 1M input tokens, $0.50 per 1M cached input, $25 per 1M output; billing begins October 5.",
    "whoIsAffected": "Teams using OpenAI day to day.",
-   "nextStep": "Skim the OpenAI change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "nextStep": "Nothing required; trial it on one real task before switching workflows.",
    "sourceUrl": "https://platform.openai.com/docs/changelog",
    "sourceLabel": "OpenAI changelog page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -44,14 +84,15 @@
    "vendorName": "Google Gemini",
    "kind": "deprecation",
    "severity": "act",
-   "headline": "antigravity-preview-05-2026 shuts down on October 5, 2026, tracked on the",
-   "whatChanged": "deprecations page. September 15, 2026",
+   "headline": "Gemini antigravity-preview-05-2026 shuts down October 5, 2026",
+   "whatChanged": "Gemini's deprecations page (updated September 15, 2026) lists antigravity-preview-05-2026 with a shutdown date of October 5, 2026.",
    "whoIsAffected": "Anyone pinned to older Google Gemini features, models, or API versions.",
-   "nextStep": "Find where you use the retiring Google Gemini item and schedule the switch before the cutoff date.",
+   "nextStep": "Search your apps and scripts for antigravity-preview-05-2026 and move to a supported model before October 5.",
    "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
    "sourceLabel": "Google Gemini changelog page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -62,14 +103,15 @@
    "vendorName": "Anthropic",
    "kind": "deprecation",
    "severity": "act",
-   "headline": "We announced the deprecation of the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 ), with retirement on the Claude API scheduled for…",
-   "whatChanged": "September 28, 2026  We've launched Claude Sonnet 5.5 ( claude-sonnet-5-5 ). It's available on the Claude API, Claude in Amazon Bedrock , Claude Platform on AWS , Claude on Google Cloud , and Claude in Microsoft Foundry . For its context window, output limits, and prices, see the Claude Sonnet 5.5 model page .",
+   "headline": "Anthropic is retiring Claude Sonnet 4.5 — Sonnet 5.5 is the replacement",
+   "whatChanged": "Anthropic announced the deprecation of claude-sonnet-4-5-20250929, with retirement on the Claude API. On September 28, 2026 it launched Claude Sonnet 5.5 across the Claude API, Amazon Bedrock, Claude Platform on AWS, Google Cloud, and Microsoft Foundry.",
    "whoIsAffected": "Anyone pinned to older Anthropic features, models, or API versions.",
-   "nextStep": "Find where you use the retiring Anthropic item and schedule the switch before the cutoff date.",
+   "nextStep": "Replace claude-sonnet-4-5-20250929 with the Sonnet 5.5 model ID wherever it is pinned.",
    "sourceUrl": "https://docs.anthropic.com/en/release-notes/api",
    "sourceLabel": "Anthropic changelog page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -80,14 +122,15 @@
    "vendorName": "Google Gemini",
    "kind": "pricing",
    "severity": "note",
-   "headline": "$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.",
-   "whatChanged": "$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027. Grounding with Google Search *",
+   "headline": "Gemini cache storage price doubles on January 1, 2027",
+   "whatChanged": "Context-caching storage is $0.50 per 1M tokens per hour through December 31, 2026, then $1.00 per 1M tokens per hour starting January 1, 2027. Grounding with Google Search is also referenced on the pricing page.",
    "whoIsAffected": "Anyone paying for Google Gemini, especially at renewal.",
-   "nextStep": "Open the Google Gemini pricing page and re-check your current plan's cost before the next renewal.",
+   "nextStep": "If you cache large contexts in Gemini, re-estimate that cost line before the January change.",
    "sourceUrl": "https://ai.google.dev/pricing",
    "sourceLabel": "Google Gemini pricing page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -98,14 +141,15 @@
    "vendorName": "Microsoft Azure OpenAI",
    "kind": "product",
    "severity": "fyi",
-   "headline": "The Sora (2025-05-02) model is a video generation model from OpenAI that can create realistic and imaginative video scenes from text…",
-   "whatChanged": "Follow the Video generation quickstart to get started. For more information, see the Video generation concepts guide. Spotlighting for prompt shields (preview)",
+   "headline": "Azure OpenAI documents the Sora video generation model (Sora 2025-05-02)",
+   "whatChanged": "The Sora (2025-05-02) model creates realistic video scenes from text prompts; Azure provides a Video generation quickstart and concepts guide. Spotlighting for prompt shields (preview) is also noted in the same release notes.",
    "whoIsAffected": "Teams using Microsoft Azure OpenAI day to day.",
-   "nextStep": "Skim the Microsoft Azure OpenAI change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "nextStep": "Optional: follow the quickstart if short AI-generated video fits your content plans.",
    "sourceUrl": "https://learn.microsoft.com/en-us/azure/ai-services/openai/whats-new",
    "sourceLabel": "Microsoft Azure OpenAI changelog page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -116,14 +160,15 @@
    "vendorName": "AWS Bedrock",
    "kind": "product",
    "severity": "fyi",
-   "headline": "Amazon Bedrock Agents (launched November 2023) is now Amazon Bedrock Agents Classic and will no longer be open to new customers starting on…",
-   "whatChanged": "Amazon Bedrock Agents Classic maintenance mode . June 30, 2026",
+   "headline": "Amazon Bedrock Agents becomes 'Agents Classic' and closes to new customers",
+   "whatChanged": "Amazon Bedrock Agents (launched November 2023) is renamed Amazon Bedrock Agents Classic and will no longer be open to new customers; the notice shows June 30, 2026 in connection with its maintenance mode.",
    "whoIsAffected": "Teams using AWS Bedrock day to day.",
-   "nextStep": "Skim the AWS Bedrock change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "nextStep": "If you run Bedrock Agents, read the Classic maintenance notice and plan your move to the current Agents offering.",
    "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html",
    "sourceLabel": "AWS Bedrock changelog page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -134,14 +179,15 @@
    "vendorName": "Mistral AI",
    "kind": "deprecation",
    "severity": "act",
-   "headline": "OCR 4.0 ( mistral-ocr-4-0 ) is deprecated and retires on September 30, 2026. Use OCR 4.1 ( mistral-ocr-4-1 or mistral-ocr-latest ) instead,…",
-   "whatChanged": "Leanstral 1.5 ( labs-leanstral-1-5 ), an experimental Labs model, is deprecated and retires on September 30, 2026. DEPRECATED Z.ai GLM 5.2 ( zai-glm-5-2 ) is deprecated and retires on October 31, 2026. Use Z.ai GLM 5.3 ( zai-glm-5-3 ) instead, at the same price. DEPRECATED",
+   "headline": "Mistral retired OCR 4.0 on September 30, 2026 — move to OCR 4.1",
+   "whatChanged": "OCR 4.0 (mistral-ocr-4-0) is deprecated and retires September 30, 2026; use OCR 4.1 (mistral-ocr-4-1 or mistral-ocr-latest). Leanstral 1.5 also retires September 30, 2026, and Z.ai GLM 5.2 retires October 31, 2026 (use GLM 5.3, same price).",
    "whoIsAffected": "Anyone pinned to older Mistral AI features, models, or API versions.",
-   "nextStep": "Find where you use the retiring Mistral AI item and schedule the switch before the cutoff date.",
+   "nextStep": "Update mistral-ocr-4-0 calls to mistral-ocr-latest now; check GLM 5.2 before October 31.",
    "sourceUrl": "https://docs.mistral.ai/getting-started/changelog/",
    "sourceLabel": "Mistral AI changelog page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -152,14 +198,15 @@
    "vendorName": "xAI",
    "kind": "deprecation",
    "severity": "act",
-   "headline": "grok-voice-transcribe-1.0 is deprecated and reaches end of life on October 2, 2026. All requests to that slug are routed to…",
-   "whatChanged": "September 25 safety_identifier request field",
+   "headline": "xAI's grok-voice-transcribe-1.0 reached end of life on October 2, 2026",
+   "whatChanged": "grok-voice-transcribe-1.0 is deprecated and reached end of life on October 2, 2026; requests to that slug are routed to xAI's current voice models. A September 25 safety_identifier request-field change is also listed.",
    "whoIsAffected": "Anyone pinned to older xAI features, models, or API versions.",
-   "nextStep": "Find where you use the retiring xAI item and schedule the switch before the cutoff date.",
+   "nextStep": "Point voice transcription at the current Grok voice model so calls keep working.",
    "sourceUrl": "https://docs.x.ai/docs/release-notes",
    "sourceLabel": "xAI changelog page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -170,14 +217,15 @@
    "vendorName": "Cohere",
    "kind": "deprecation",
    "severity": "act",
-   "headline": "Effective April 4, 2026, the following models are no longer available. Requests using these model IDs will fail.",
-   "whatChanged": "Retired models: embed-english-v2.0",
+   "headline": "Cohere retired legacy model IDs — requests now fail (embed-english-v2.0 among them)",
+   "whatChanged": "Effective April 4, 2026, the listed Cohere models are no longer available and requests using these model IDs will fail. embed-english-v2.0 is shown among the retired models.",
    "whoIsAffected": "Anyone pinned to older Cohere features, models, or API versions.",
-   "nextStep": "Find where you use the retiring Cohere item and schedule the switch before the cutoff date.",
+   "nextStep": "Search your code for retired Cohere model IDs, starting with embed-english-v2.0, and upgrade.",
    "sourceUrl": "https://docs.cohere.com/changelog",
    "sourceLabel": "Cohere changelog page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -188,14 +236,15 @@
    "vendorName": "Microsoft 365 Copilot",
    "kind": "security",
    "severity": "note",
-   "headline": "Microsoft Copilot is upholding data residency commitments as outlined in the Microsoft Product Terms and Data Protection Addendum.…",
-   "whatChanged": "Extensibility of Microsoft Copilot For more information, see the following articles:",
+   "headline": "Microsoft restates Copilot data-residency commitments",
+   "whatChanged": "Microsoft Copilot is upholding data residency commitments as outlined in the Microsoft Product Terms and Data Protection Addendum, with extensibility documentation linked from the same notice.",
    "whoIsAffected": "Microsoft 365 Copilot admins and whoever owns security/compliance.",
-   "nextStep": "Read the Microsoft 365 Copilot security note and confirm your settings still match your policy.",
+   "nextStep": "No action unless your data-residency posture is under review.",
    "sourceUrl": "https://learn.microsoft.com/en-us/microsoft-365-copilot/microsoft-365-copilot-privacy",
    "sourceLabel": "Microsoft 365 Copilot security page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -206,14 +255,15 @@
    "vendorName": "Microsoft Azure OpenAI",
    "kind": "pricing",
    "severity": "note",
-   "headline": "GPT-4o-Realtime-Preview-2024-12-17-US/EU – Data Zones",
-   "whatChanged": "GPT-4o-Realtime-Preview-2024-12-17-Regional GPT-4o-Mini-Realtime-Preview-2024-12-17-Global",
+   "headline": "Azure OpenAI lists GPT-4o-Realtime-Preview data-zone SKUs",
+   "whatChanged": "GPT-4o-Realtime-Preview-2024-12-17 appears with US/EU Data Zones, Regional, and Global variants, alongside GPT-4o-Mini-Realtime-Preview-2024-12-17 variants on the Azure pricing page.",
    "whoIsAffected": "Anyone paying for Microsoft Azure OpenAI, especially at renewal.",
-   "nextStep": "Open the Microsoft Azure OpenAI pricing page and re-check your current plan's cost before the next renewal.",
+   "nextStep": "If you deploy realtime voice, confirm your region and data-zone choice matches the new SKUs.",
    "sourceUrl": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/",
    "sourceLabel": "Microsoft Azure OpenAI pricing page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -224,14 +274,15 @@
    "vendorName": "Microsoft 365 Copilot",
    "kind": "product",
    "severity": "fyi",
-   "headline": "Updates released between August 26, 2026, and September 22, 2026.",
-   "whatChanged": "Navigate to your workbook changes directly from the Copilot chat pane response [Windows, Web, Mac] In Copilot in Excel, the response contains links to highlight where changes are made in your workbook. Navigate directly to new sheets, tables, ranges, and objects like charts and shapes.",
+   "headline": "Copilot in Excel now links chat answers to the exact workbook changes (Aug 26 – Sep 22, 2026)",
+   "whatChanged": "In Copilot in Excel, responses now contain links that highlight where changes were made, and navigate directly to new sheets, tables, ranges, and objects like charts and shapes across Windows, Web, and Mac.",
    "whoIsAffected": "Teams using Microsoft 365 Copilot day to day.",
-   "nextStep": "Skim the Microsoft 365 Copilot change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "nextStep": "Let your spreadsheet users know; it makes Copilot's edits much easier to audit.",
    "sourceUrl": "https://learn.microsoft.com/en-us/microsoft-365-copilot/release-notes",
    "sourceLabel": "Microsoft 365 Copilot changelog page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -242,14 +293,15 @@
    "vendorName": "GitHub Copilot",
    "kind": "pricing",
    "severity": "note",
-   "headline": "Usage from your existing licensed users continues to draw from their included monthly allowance as it does today. Beginning June 1, 2026,…",
-   "whatChanged": "Is Copilot code review usage from users without a Copilot license enabled by default? How do I control the cost? No. This capability is off by default and gives the enterprise admin control to enable or disable. An admin must explicitly enable two separate policies to activate:",
+   "headline": "Copilot draws usage from licensed users' allowance; code review for unlicensed users is off by default",
+   "whatChanged": "Usage from existing licensed users continues to draw from their included monthly allowance as it does today (from June 1, 2026). Copilot code review for users without a Copilot license is off by default; an admin must enable two separate policies to turn it on.",
    "whoIsAffected": "Anyone paying for GitHub Copilot, especially at renewal.",
-   "nextStep": "Open the GitHub Copilot pricing page and re-check your current plan's cost before the next renewal.",
+   "nextStep": "Admins: leave the code-review policies off unless you have budgeted the extra usage.",
    "sourceUrl": "https://github.com/features/copilot/plans",
    "sourceLabel": "GitHub Copilot pricing page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "initial-scan",
@@ -260,13 +312,14 @@
    "vendorName": "Vercel",
    "kind": "product",
    "severity": "fyi",
-   "headline": "Laya from Convai Innovations is available on Vercel AI Gateway and free through October 31, 2026, when served by Boundless.",
-   "whatChanged": "Zachary Chen, Jerilyn Zheng Microsoft AI models are now available on AI Gateway",
+   "headline": "Vercel AI Gateway adds Laya (free through Oct 31, 2026) and Microsoft AI models",
+   "whatChanged": "Laya from Convai Innovations is available on Vercel AI Gateway and free through October 31, 2026 when served by Boundless. Microsoft AI models are also now available on AI Gateway.",
    "whoIsAffected": "Teams using Vercel day to day.",
-   "nextStep": "Skim the Vercel change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "nextStep": "Worth a quick test if you prototype AI features on Vercel.",
    "sourceUrl": "https://vercel.com/changelog",
    "sourceLabel": "Vercel changelog page",
    "detectedAt": "2026-10-03"
-  }
+  },
+  "polished": true
  }
 ]

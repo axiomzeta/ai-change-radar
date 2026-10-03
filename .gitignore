@@ -6,3 +6,5 @@ out/
 
 # pipeline snapshots are local state, regenerated each run
 data/pipeline/snapshots/
+data/pipeline/inbox/
+data/pipeline/last-*.json

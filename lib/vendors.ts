@@ -48,11 +48,11 @@ export const VENDORS: Vendor[] = [
   // CRM & Support
   { id: "salesforce-einstein", name: "Salesforce Einstein & Agentforce", category: "CRM & Support", blurb: "Einstein AI and Agentforce agents.", sources: { changelog: "https://help.salesforce.com/s/articleView?id=release-notes.rn_einstein.htm", pricing: "https://www.salesforce.com/agentforce/pricing/", security: "https://trust.salesforce.com/" } },
   { id: "hubspot-ai", name: "HubSpot Breeze AI", category: "CRM & Support", blurb: "Breeze agents and AI across HubSpot hubs.", sources: { changelog: "https://www.hubspot.com/product-updates", pricing: "https://www.hubspot.com/pricing" } },
-  { id: "zendesk-ai", name: "Zendesk AI", category: "CRM & Support", blurb: "AI agents and copilot for support teams.", sources: { changelog: "https://support.zendesk.com/hc/en-us/articles/4408835107104", pricing: "https://www.zendesk.com/pricing/" } },
+  { id: "zendesk-ai", name: "Zendesk AI", category: "CRM & Support", blurb: "AI agents and copilot for support teams.", sources: { changelog: "https://support.zendesk.com/hc/en-us/sections/4405298877338-What-s-New-in-Zendesk/", pricing: "https://www.zendesk.com/pricing/" } },
   { id: "intercom-fin", name: "Intercom Fin", category: "CRM & Support", blurb: "Fin AI agent for customer service.", sources: { changelog: "https://www.intercom.com/changes", pricing: "https://www.intercom.com/pricing" } },
 
   // Creative AI
-  { id: "adobe-firefly", name: "Adobe Firefly", category: "Creative AI", blurb: "Firefly generative AI in Creative Cloud.", sources: { changelog: "https://helpx.adobe.com/firefly/whats-new.html", pricing: "https://www.adobe.com/products/firefly/pricing.html" } },
+  { id: "adobe-firefly", name: "Adobe Firefly", category: "Creative AI", blurb: "Firefly generative AI in Creative Cloud.", sources: { changelog: "https://helpx.adobe.com/firefly/whats-new.html", pricing: "https://www.adobe.com/products/firefly/plans.html" } },
   { id: "canva-magic", name: "Canva Magic Studio", category: "Creative AI", blurb: "Canva's AI design suite.", sources: { changelog: "https://www.canva.com/newsroom/", pricing: "https://www.canva.com/pricing/" } },
   { id: "midjourney", name: "Midjourney", category: "Creative AI", blurb: "Image generation and editing.", sources: { changelog: "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version", pricing: "https://www.midjourney.com/account/" } },
   { id: "runway", name: "Runway", category: "Creative AI", blurb: "Gen video models and editor.", sources: { changelog: "https://help.runwayml.com/hc/en-us/sections/16725724627219", pricing: "https://runwayml.com/pricing" } },

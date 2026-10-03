@@ -217,3 +217,59 @@ export function candidateFromInitialScan(check: SourceCheck, lines: string[]): Q
   const excerpt = lines.slice(idx + 1, idx + 3).join(" ");
   return makeItem(check, headline, excerpt || `Latest entry detected on the ${check.label}.`, "initial-scan");
 }
+
+/** Shared queue/brief plumbing used by the runner, ingest, and polish. */
+
+export const dataDir = path.join(process.cwd(), "data");
+export const queuePath = path.join(dataDir, "pipeline", "queue.json");
+export const briefPath = path.join(dataDir, "briefs", "latest.json");
+
+export async function loadQueue(): Promise<QueueEntry[]> {
+  try {
+    return JSON.parse(await readFile(queuePath, "utf8")) as QueueEntry[];
+  } catch {
+    return [];
+  }
+}
+
+export async function saveQueue(entries: QueueEntry[]): Promise<void> {
+  await mkdir(path.dirname(queuePath), { recursive: true });
+  await writeFile(queuePath, JSON.stringify(entries, null, 1) + "\n", "utf8");
+}
+
+export function mergeCandidates(existing: QueueEntry[], candidates: QueueEntry[]): QueueEntry[] {
+  const seen = new Set(
+    existing.map((e) => `${e.item.vendorId}|${e.item.kind}|${e.item.headline.toLowerCase()}`),
+  );
+  const fresh = candidates.filter((c) => {
+    const key = `${c.item.vendorId}|${c.item.kind}|${c.item.headline.toLowerCase()}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  return [...fresh, ...existing];
+}
+
+function mondayOf(date: Date): string {
+  const d = new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()));
+  const day = d.getUTCDay();
+  const diff = day === 0 ? -6 : 1 - day;
+  d.setUTCDate(d.getUTCDate() + diff);
+  return d.toISOString().slice(0, 10);
+}
+
+export async function regenerateBrief(entries: QueueEntry[]): Promise<void> {
+  const severityRank = { act: 0, note: 1, fyi: 2 } as const;
+  const pending = entries
+    .filter((e) => e.status === "pending")
+    .map((e) => e.item)
+    .sort((a, b) => severityRank[a.severity] - severityRank[b.severity]);
+  const brief = {
+    weekOf: mondayOf(new Date()),
+    generatedAt: new Date().toISOString(),
+    draft: true,
+    items: pending,
+  };
+  await mkdir(path.dirname(briefPath), { recursive: true });
+  await writeFile(briefPath, JSON.stringify(brief, null, 1) + "\n", "utf8");
+}

@@ -7,6 +7,8 @@ export interface QueueEntry {
   item: ChangeItem;
   status: QueueStatus;
   origin: QueueOrigin;
+  /** True once the AI polish pass has rewritten this item's text. */
+  polished?: boolean;
 }
 
 export interface BriefFile {
