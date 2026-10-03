@@ -1,15 +1,16 @@
 /**
  * Commerce boundary.
  *
- * AI Change Radar is a headless Shopify store: Shopify will own products,
- * subscriptions (selling plans), checkout, and customer accounts, while this
- * app owns the marketing site, onboarding, and brief delivery.
+ * AI Change Radar is a headless Shopify store: Shopify owns the tier
+ * products, subscription selling plans, checkout, and customer accounts;
+ * this app owns the marketing site, onboarding, and brief delivery.
  *
- * Until Zebulon connects the My Store 7 Admin API token, every implementation
- * below is a local stub that keeps onboarding submissions on the device
- * (localStorage) so the full flow can be reviewed end-to-end. Swapping in
- * Shopify means implementing this same interface against the Admin API —
- * no page changes required.
+ * Wiring status: checkout is live-ready. When SHOPIFY_STORE_DOMAIN +
+ * SHOPIFY_TIER_MAP are set (see lib/shopify/config.ts), onboarding POSTs to
+ * /api/checkout and redirects the customer to Shopify's hosted checkout with
+ * the tier's selling plan applied. Until then, submissions persist locally
+ * (localStorage) as "pending-shopify" so the full flow — including the owner
+ * view — works end-to-end.
  */
 
 export interface OnboardingSubmission {
@@ -43,12 +44,26 @@ export function saveLocalOnboarding(sub: OnboardingSubmission): void {
 }
 
 /**
- * TODO(shopify): POST the submission to Shopify (draft order / subscription
- * contract via selling plan) and return the hosted checkout URL.
- * For now, checkout is intentionally stubbed: onboarding collects intent,
- * and the owner view lists pending submissions.
+ * Begin checkout for a completed onboarding form.
+ * Returns the Shopify checkout URL when configured (caller should redirect),
+ * or null when the store isn't connected yet (submission stays pending).
  */
 export async function beginCheckout(sub: OnboardingSubmission): Promise<{ checkoutUrl: string | null }> {
   saveLocalOnboarding(sub);
+  try {
+    const res = await fetch("/api/checkout", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(sub),
+    });
+    if (!res.ok) return { checkoutUrl: null };
+    const data = (await res.json()) as { checkoutUrl?: string | null };
+    if (data.checkoutUrl) {
+      window.location.href = data.checkoutUrl;
+      return { checkoutUrl: data.checkoutUrl };
+    }
+  } catch {
+    // Network/config issue — fall through to the local pending flow.
+  }
   return { checkoutUrl: null };
 }

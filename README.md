@@ -30,10 +30,15 @@ onboarding, and brief delivery.
 - `lib/radar.ts` — change-item model + sample items (the live pipeline emits
   this same shape)
 - `lib/pricing.ts` — tier config (single source of truth for prices)
-- `lib/commerce.ts` — commerce boundary. Currently a local stub (onboarding
-  submissions persist to localStorage, owner view lists them as pending);
-  swap in Shopify Admin API calls behind this interface when the My Store 7
-  token is connected. No page changes required.
+- `lib/commerce.ts` — commerce boundary. Checkout is wired: when Shopify is
+  configured it redirects to the hosted checkout; until then submissions
+  persist to localStorage as pending.
+- `lib/shopify/` — runtime config + cart-permalink checkout builder. The
+  deployed app needs no Admin token (Shopify hosts checkout); the one-time
+  `scripts/shopify-setup.py` creates the tier products + monthly selling
+  plans via the Admin API once the My Store 7 token is connected.
+- `app/api/checkout` + `app/api/shopify/webhooks` — checkout hand-off route
+  and the (HMAC-ready) webhook endpoint for subscription events.
 
 ## Run
 
@@ -45,5 +50,8 @@ npm run build   # production build
 
 ## Status
 
-Front-end built and verified. Pending: Shopify connection (My Store 7 Admin
-API token), live source fetchers, scheduled Monday delivery job.
+Front-end live on Vercel. Checkout wiring built and smoke-tested end-to-end
+with test config. Pending: My Store 7 connection (domain + Admin API token),
+then run `scripts/shopify-setup.py`, set the two env values it prints, and
+checkout goes fully live. After that: live source fetchers + scheduled
+Monday delivery job.
