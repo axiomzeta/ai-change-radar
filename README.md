@@ -1,0 +1,49 @@
+# AI Change Radar
+
+A low-touch subscription service that helps small and midsize companies stay
+on top of changes in the AI tools they use.
+
+Customers select their industry and AI vendors. AI Change Radar watches public
+vendor sources (changelogs, pricing pages, security and policy docs) and
+delivers a concise weekly brief: what changed, who it affects, and the
+practical next step — with sources.
+
+## Model
+
+- **Product:** weekly digest, not consulting. Self-serve onboarding, recurring
+  automated delivery, owner review before send.
+- **Revenue:** subscription, tiered by how many vendors a customer tracks
+  (working hypothesis — see `lib/pricing.ts`).
+- **Roadmap (later, not initial offer):** urgent between-brief alerts, a
+  readiness guide.
+
+## Architecture
+
+Headless Shopify: Shopify owns products, subscription selling plans,
+checkout, and customer accounts. This Next.js app owns the marketing site,
+onboarding, and brief delivery.
+
+- `app/` — landing (`/`), sample brief (`/sample`), onboarding
+  (`/onboarding`), owner review (`/owner`)
+- `lib/vendors.ts` — vendor catalog + public source registry the radar
+  pipeline watches
+- `lib/radar.ts` — change-item model + sample items (the live pipeline emits
+  this same shape)
+- `lib/pricing.ts` — tier config (single source of truth for prices)
+- `lib/commerce.ts` — commerce boundary. Currently a local stub (onboarding
+  submissions persist to localStorage, owner view lists them as pending);
+  swap in Shopify Admin API calls behind this interface when the My Store 7
+  token is connected. No page changes required.
+
+## Run
+
+```bash
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # production build
+```
+
+## Status
+
+Front-end built and verified. Pending: Shopify connection (My Store 7 Admin
+API token), live source fetchers, scheduled Monday delivery job.
