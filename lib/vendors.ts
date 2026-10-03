@@ -55,7 +55,7 @@ export const VENDORS: Vendor[] = [
   { id: "adobe-firefly", name: "Adobe Firefly", category: "Creative AI", blurb: "Firefly generative AI in Creative Cloud.", sources: { changelog: "https://helpx.adobe.com/firefly/whats-new.html", pricing: "https://www.adobe.com/products/firefly/plans.html" } },
   { id: "canva-magic", name: "Canva Magic Studio", category: "Creative AI", blurb: "Canva's AI design suite.", sources: { changelog: "https://www.canva.com/newsroom/", pricing: "https://www.canva.com/pricing/" } },
   { id: "midjourney", name: "Midjourney", category: "Creative AI", blurb: "Image generation and editing.", sources: { changelog: "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version", pricing: "https://www.midjourney.com/account/" } },
-  { id: "runway", name: "Runway", category: "Creative AI", blurb: "Gen video models and editor.", sources: { changelog: "https://help.runwayml.com/hc/en-us/sections/16725724627219", pricing: "https://runwayml.com/pricing" } },
+  { id: "runway", name: "Runway", category: "Creative AI", blurb: "Gen video models and editor.", sources: { changelog: "https://runway.com/changelog", pricing: "https://runwayml.com/pricing" } },
 
   // Developer Tools
   { id: "github-copilot", name: "GitHub Copilot", category: "Developer Tools", blurb: "AI pair programmer and agents.", sources: { changelog: "https://github.blog/changelog/label/copilot/", pricing: "https://github.com/features/copilot/plans", status: "https://www.githubstatus.com/" } },
