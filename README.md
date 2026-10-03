@@ -50,10 +50,10 @@ npm run build   # production build
 
 ## Status
 
-Front-end live on Vercel. Shopify connected 2026-10-03: Axiom Zeta
-Innovations store (`vercel-store-6dd88052-wz1ceau0.myshopify.com`) — the
-three tier products and the monthly subscription selling plan were created
-by `scripts/shopify-setup.py`, and `SHOPIFY_STORE_DOMAIN` +
-`SHOPIFY_TIER_MAP` are set in the Vercel project, so onboarding now
-redirects to real Shopify hosted checkout. Remaining: live source
-fetchers + scheduled Monday delivery job.
+Front-end live at https://www.aichangeradar.com. Shopify connected
+2026-10-03: Axiom Zeta Innovations store — the three tier products and the
+monthly subscription selling plan were created by
+`scripts/shopify-setup.py`, `SHOPIFY_STORE_DOMAIN` (= shop.aichangeradar.com)
+and `SHOPIFY_TIER_MAP` are set in the Vercel project, and onboarding
+redirects to branded Shopify hosted checkout (verified end-to-end).
+Remaining: live source fetchers + scheduled Monday delivery job.
