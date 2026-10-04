@@ -147,6 +147,32 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="section">
+        <div className="container">
+          <p className="kicker">Premium action layer</p>
+          <h2>Briefs tell you what changed. Navigator helps you act on it.</h2>
+          <p className="sub">
+            AZxAI Navigator is the premium companion to AI Change Radar: turn weekly vendor changes into
+            tracked decisions, owners, and approved next actions.
+          </p>
+          <div className="grid-2">
+            <div className="card">
+              <h3>AI Change Radar</h3>
+              <p>Know what changed, why it matters, and what to check first.</p>
+            </div>
+            <div className="card">
+              <h3>AZxAI Navigator</h3>
+              <p>Decide, assign, and track the response inside your AI operations.</p>
+              <p style={{ marginTop: 14 }}>
+                <a className="button-ghost" href="https://azxai-navigator.onrender.com" target="_blank" rel="noreferrer">
+                  Open AZxAI Navigator →
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="section" id="pricing">
         <div className="container">
           <p className="kicker">Pricing</p>

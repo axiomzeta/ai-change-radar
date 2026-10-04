@@ -35,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <Link href="/sample">Sample brief</Link>
                 <Link href="/#pricing">Pricing</Link>
                 <Link href="/#coverage">Coverage</Link>
-                <Link href="/owner">Owner review</Link>
+                <a href="https://azxai-navigator.onrender.com" target="_blank" rel="noreferrer">Navigator</a>
               </nav>
               <Link href="/onboarding" className="cta-button">
                 Start tracking
@@ -48,7 +48,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <p>
                 <strong>AI Change Radar</strong> — every AI vendor change that matters, once a week.
               </p>
-              <p className="footer-note">Built on public vendor sources. Cancel anytime.</p>
+              <p className="footer-note">
+                By <a href="https://axiomzeta-innovations.com" target="_blank" rel="noreferrer">Axiom Zeta Innovations</a>. Built on public vendor sources. Cancel anytime.
+              </p>
             </div>
           </footer>
         </div>
