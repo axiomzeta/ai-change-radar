@@ -1,5 +1,347 @@
 [
  {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-adobe-firefly-product-a8aba0",
+   "vendorId": "adobe-firefly",
+   "vendorName": "Adobe Firefly",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Learn with step-by-step video tutorials and hands-on guidance right in the app.",
+   "whatChanged": "Access your favorite Creative Cloud apps, services, file management, and more. Join discussions, find answers, learn from experts, and share your knowledge.",
+   "whoIsAffected": "Teams using Adobe Firefly day to day.",
+   "nextStep": "Skim the Adobe Firefly change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://helpx.adobe.com/firefly/whats-new.html",
+   "sourceLabel": "Adobe Firefly changelog page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-canva-magic-pricing-55d323",
+   "vendorId": "canva-magic",
+   "vendorName": "Canva Magic Studio",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Enterprise: Let's talk. SSO and SCIM provisioning. Custom apps. 1000 Brand Kits with tiered approvals and multi-team management. Priority…",
+   "whatChanged": "Free: US$ 0 /year for one person. Easy drag-and-drop editor and 1,000+ design types. 1.6M+ templates. 4.7M+ photos, videos, graphics, and audio. 1 Brand Kit (3 colors only). Ad insights and AI ad creation. 5GB of cloud storage. Up to 20 Standard or Premium AI uses. AI allowance: Free — Standard AI tools up to 20 uses, Premium up to 20 uses, Ultra unavailable. Pro — Premium up to 200 uses, Ultra up to 20 uses. AI Pass is a recurring monthly add-on; AI top-ups are a one-time pu",
+   "whoIsAffected": "Anyone paying for Canva Magic Studio, especially at renewal.",
+   "nextStep": "Open the Canva Magic Studio pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.canva.com/pricing/",
+   "sourceLabel": "Canva Magic Studio pricing page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-hubspot-ai-product-ef3a0b",
+   "vendorId": "hubspot-ai",
+   "vendorName": "HubSpot Breeze AI",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Three reporting mistakes that are silently breaking your HubSpot dashboards — and how to fix them HubSpot Coaching & Success Resources | |…",
+   "whatChanged": "Small Group Coaching session with HubSpot's Customer Success team to get the most out of your HubSpot tools! HubSpot Community Blog Learn from HubSpot experts Coaching & Success Resources Learn from HubSpot experts through coaching, educational content, and actionable resources built to support your success. Join a",
+   "whoIsAffected": "Teams using HubSpot Breeze AI day to day.",
+   "nextStep": "Skim the HubSpot Breeze AI change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://www.hubspot.com/product-updates",
+   "sourceLabel": "HubSpot Breeze AI changelog page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-midjourney-product-c6fe44",
+   "vendorId": "midjourney",
+   "vendorName": "Midjourney",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "V8.2 released as the default version on July 24, 2026. V8.2 is an update focused on aesthetics, image quality, and Personalization. It also…",
+   "whatChanged": "V8.1 released on April 14, 2026, and was the default version from June 10 to July 23, 2026. V8.1 is our fastest model so far, with standard jobs rendering about 4–5 times faster than earlier versions. V8.1 features HD images, allowing you to generate higher resolution 2K images, without upscaling. HD costs 1.3 minutes of GPU time, compared to SD which costs 0.8 minutes of GPU time.",
+   "whoIsAffected": "Teams using Midjourney day to day.",
+   "nextStep": "Skim the Midjourney change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+   "sourceLabel": "Midjourney changelog page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-openai-pricing-e1710c",
+   "vendorId": "openai",
+   "vendorName": "OpenAI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "- Advanced data privacy with custom data retention policies, encryption at rest and in transit, and no training on your business data by…",
+   "whatChanged": "- Enterprise-level security and controls, including SCIM, EKM, user analytics, domain verification, and role-based access controls - 24/7 priority support, SLAs, custom legal terms, and access to AI advisors (eligible customers)",
+   "whoIsAffected": "Anyone paying for OpenAI, especially at renewal.",
+   "nextStep": "Open the OpenAI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://openai.com/api/pricing/",
+   "sourceLabel": "OpenAI pricing page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-runway-product-953c84",
+   "vendorId": "runway",
+   "vendorName": "Runway",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Team is a new self-serve plan for small teams that create together in Runway. Every seat adds 6,900 credits a month to one shared pool, and…",
+   "whatChanged": "Introducing, Act-One. A new way to generate expressive character performances inside Gen-3 Alpha using a single driving video and character image. No motion capture or rigging required. Act-One is gradually rolling out to users and will soon be available to everyone. Video to Video represents a new control mechanism for precise movement, expressiveness and intent within generations. To use Video to Video, simply upload your input video, prompt in any aesthetic direction you l",
+   "whoIsAffected": "Teams using Runway day to day.",
+   "nextStep": "Skim the Runway change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://runway.com/changelog",
+   "sourceLabel": "Runway changelog page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-xai-pricing-cb8668",
+   "vendorId": "xai",
+   "vendorName": "xAI",
+   "kind": "pricing",
+   "severity": "act",
+   "headline": "Enterprise API controls: SSO, audit logging, SOC 2 Type II, HIPAA eligible with BAA, data residency, monthly invoicing, custom rate limits,…",
+   "whatChanged": "API serves grok-4.7, grok-4.6, grok-4.5 for text, reasoning, and coding, plus Grok Imagine and Grok Voice families. Older models are retired on a published schedule. grok-4.7 — newest flagship model for coding and knowledge work. 500k context window. Text Input $2.00 / 1M tokens, Output $6.00 / 1M tokens.",
+   "whoIsAffected": "Anyone paying for xAI, especially at renewal.",
+   "nextStep": "Open the xAI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://x.ai/api",
+   "sourceLabel": "xAI pricing page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-anthropic-pricing-3c4572",
+   "vendorId": "anthropic",
+   "vendorName": "Anthropic",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Individual Team & Enterprise API",
+   "whatChanged": "Anthropic updated its pricing page.",
+   "whoIsAffected": "Anyone paying for Anthropic, especially at renewal.",
+   "nextStep": "Open the Anthropic pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.anthropic.com/pricing",
+   "sourceLabel": "Anthropic pricing page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-google-gemini-product-ea213a",
+   "vendorId": "google-gemini",
+   "vendorName": "Google Gemini",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Gemini Omni Flash 公开预览版 ：于 gemini-omni-flash-preview 发布，是一款高性能多模态模型，旨在实现高速视频生成和对话式视频编辑。借助 Interactions API ，您可以根据文本说明生成 3-10 秒的 720p…",
+   "whatChanged": "发布了 gemini-2.5-flash-preview-native-audio-dialog 和 gemini-2.5-flash-exp-native-audio-thinking-dialog ，这是两款新的 Gemini 模型，适用于 Live API，具有原生音频输出功能。如需了解详情，请参阅 Live API 指南 和 Gemini 2.5 Flash 原生音频 。 Gemini 2.5 模型访问权限更新 ：为确保所有用户都能获得可靠的性能，我们将 2.5 模型的访问权限限制为仅限过去曾积极使用过这些模型的用户。这些模型不会被弃用，并且会继续通过 API 提供服务，直至另行通知。对于任何新项目，请使用我们的最新模型：3.5 Flash-Lite 或 3.8 Flash。这有助于我们为持续进行的旧版工作流和新应用保持充足的容量。",
+   "whoIsAffected": "Teams using Google Gemini day to day.",
+   "nextStep": "Skim the Google Gemini change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
+   "sourceLabel": "Google Gemini changelog page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-xai-pricing-e71378",
+   "vendorId": "xai",
+   "vendorName": "xAI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Yes. The SpaceXAI API supports enterprise controls including SSO, audit logging, SOC 2, HIPAA-eligible deployments with a BAA , data…",
+   "whatChanged": "The Playground comes with every Console account: chat with Grok, generate images and video, and test the latest models before you write any integration code. When you’re ready to ship, API usage is billed per token. SpaceXAI API pricing is usage-based: grok-4.7 , the latest flagship, costs $2 per million input tokens and $6 per million output tokens. Full, always-current pricing for every Grok model is in the docs .",
+   "whoIsAffected": "Anyone paying for xAI, especially at renewal.",
+   "nextStep": "Open the xAI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://x.ai/api",
+   "sourceLabel": "xAI pricing page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-ms365-copilot-pricing-840ced",
+   "vendorId": "ms365-copilot",
+   "vendorName": "Microsoft 365 Copilot",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Microsoft Copilot Plans and Pricing—AI for Business | Microsoft 365 This is the Trace Id: 9a7ced1923cb13f39d0a571f55949e43",
+   "whatChanged": "Microsoft 365 Copilot updated its pricing page.",
+   "whoIsAffected": "Anyone paying for Microsoft 365 Copilot, especially at renewal.",
+   "nextStep": "Open the Microsoft 365 Copilot pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+   "sourceLabel": "Microsoft 365 Copilot pricing page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-workspace-gemini-pricing-4df6d3",
+   "vendorId": "workspace-gemini",
+   "vendorName": "Google Workspace Gemini",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "sell Get up to 30% off your first 3 months of Google Workspace. Offer valid for a limited time. Discount applied at checkout.",
+   "whatChanged": "Google Workspace Gemini updated its pricing page.",
+   "whoIsAffected": "Anyone paying for Google Workspace Gemini, especially at renewal.",
+   "nextStep": "Open the Google Workspace Gemini pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://workspace.google.com/pricing",
+   "sourceLabel": "Google Workspace Gemini pricing page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-slack-ai-pricing-e878f7",
+   "vendorId": "slack-ai",
+   "vendorName": "Slack AI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Slack CRM: Generate meeting insights & Salesforce tasks, and more",
+   "whatChanged": "Start work faster with pre-made templates for every task. Customize, extend, and unify your tech stack in Slack",
+   "whoIsAffected": "Anyone paying for Slack AI, especially at renewal.",
+   "nextStep": "Open the Slack AI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://slack.com/pricing",
+   "sourceLabel": "Slack AI pricing page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-workspace-gemini-security-db06ac",
+   "vendorId": "workspace-gemini",
+   "vendorName": "Google Workspace Gemini",
+   "kind": "security",
+   "severity": "note",
+   "headline": "Direct Gemini exactly which files, documents, or email threads in your Google Drive to use to keep responses context-specific and relevant…",
+   "whatChanged": "Discover how to use the four-element prompting framework (Persona, Task, Context, and Format) to get the highest quality AI responses inside Workspace. Learn how Google Workspace administrators and content owners manage permission boundaries and access controls to keep your company data secure.",
+   "whoIsAffected": "Google Workspace Gemini admins and whoever owns security/compliance.",
+   "nextStep": "Read the Google Workspace Gemini security note and confirm your settings still match your policy.",
+   "sourceUrl": "https://support.google.com/a/answer/13970859",
+   "sourceLabel": "Google Workspace Gemini security page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-salesforce-einstein-security-4d8546",
+   "vendorId": "salesforce-einstein",
+   "vendorName": "Salesforce Einstein & Agentforce",
+   "kind": "security",
+   "severity": "note",
+   "headline": "ongoing events | 1 maintenance",
+   "whatChanged": "Salesforce Einstein & Agentforce updated its security page.",
+   "whoIsAffected": "Salesforce Einstein & Agentforce admins and whoever owns security/compliance.",
+   "nextStep": "Read the Salesforce Einstein & Agentforce security note and confirm your settings still match your policy.",
+   "sourceUrl": "https://trust.salesforce.com/",
+   "sourceLabel": "Salesforce Einstein & Agentforce security page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-intercom-fin-pricing-19e98f",
+   "vendorId": "intercom-fin",
+   "vendorName": "Intercom Fin",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "All plans include free, unlimited live chat, support email, in-app chats, banners, and tooltips. Pay-as-you-go for email campaigns, SMS,…",
+   "whatChanged": "“ We’re saving hundreds of thousands of dollars with Fin today, and as we continue to open more studios, that’s projected to reach millions. ” “ Since launching Fin AI Agent, our resolution time has gone from five days and five hours to four hours and 37 minutes, a 96% decrease. ”",
+   "whoIsAffected": "Anyone paying for Intercom Fin, especially at renewal.",
+   "nextStep": "Open the Intercom Fin pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.intercom.com/pricing",
+   "sourceLabel": "Intercom Fin pricing page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-canva-magic-pricing-78f323",
+   "vendorId": "canva-magic",
+   "vendorName": "Canva Magic Studio",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "It seems you are using an old or unsupported browser. To continue enjoying Canva, please update to a recent version of one of the following…",
+   "whatChanged": "Alternatively click here to get Canva for Android or iOS. Unsupported client – Canva Please update your browser",
+   "whoIsAffected": "Anyone paying for Canva Magic Studio, especially at renewal.",
+   "nextStep": "Open the Canva Magic Studio pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.canva.com/pricing/",
+   "sourceLabel": "Canva Magic Studio pricing page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-midjourney-product-f65a92",
+   "vendorId": "midjourney",
+   "vendorName": "Midjourney",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "V8.2 images are more creative, bold, sophisticated, and edgy. Personalization \"understands\" your aesthetic tastes much better, especially…",
+   "whatChanged": "Niji models are a special series within Midjourney, developed in collaboration with Spellbrush, to focus on Eastern and anime aesthetics and illustrative styles. Niji models have their own dedicated website and Discord server , providing a tailored experience for anime enthusiasts. V8.2 released as the default version on July 24, 2026. V8.2 is an update focused on aesthetics, image quality, and Personalization . It also features the new Edit Model , which replaces Omni Refere",
+   "whoIsAffected": "Teams using Midjourney day to day.",
+   "nextStep": "Skim the Midjourney change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+   "sourceLabel": "Midjourney changelog page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261005-runway-product-9acd61",
+   "vendorId": "runway",
+   "vendorName": "Runway",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Video to Video in Gen-3 Alpha Video to Video represents a new control mechanism for precise movement, expressiveness and intent within…",
+   "whatChanged": "Gen-3 Alpha Text to Video Gen-3 Alpha is the first of an upcoming series of models trained by Runway on a new infrastructure built for large-scale multimodal training. It is a major improvement in fidelity, consistency, and motion over Gen-2, and a step towards building General World Models . Act-One in Gen-3 Alpha Introducing, Act-One. A new way to generate expressive character performances inside Gen-3 Alpha using a single driving video and character image. No motion captur",
+   "whoIsAffected": "Teams using Runway day to day.",
+   "nextStep": "Skim the Runway change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://runway.com/changelog",
+   "sourceLabel": "Runway changelog page",
+   "detectedAt": "2026-10-05"
+  }
+ },
+ {
   "origin": "initial-scan",
   "status": "pending",
   "item": {
