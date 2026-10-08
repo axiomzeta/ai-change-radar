@@ -1,8 +1,22 @@
 {
  "weekOf": "2026-10-05",
- "generatedAt": "2026-10-05T12:09:59.232Z",
+ "generatedAt": "2026-10-08T02:01:25.000Z",
  "draft": true,
  "items": [
+  {
+   "id": "chg-20261007-google-gemini-tier-restriction",
+   "vendorId": "google-gemini",
+   "vendorName": "Google Gemini",
+   "kind": "product",
+   "severity": "act",
+   "headline": "Gemini app model access shrinks by tier starting Oct 9",
+   "whatChanged": "Google is restricting which models the Gemini app offers per plan tier. No-plan (free) users keep Flash-Lite only — Flash and Pro leave the model picker. AI Plus ($4.99/mo) keeps Flash-Lite and Flash but loses Pro (affected users get an email with their own timeline). AI Pro and Ultra keep all three. This is an eligibility change, not a quota cut: you lose the choice of model, not just the budget. Applies to personal accounts; Workspace accounts are not mentioned.",
+   "whoIsAffected": "Anyone using the Gemini app, especially free users and AI Plus subscribers who rely on Pro for harder tasks.",
+   "nextStep": "If anyone on your team leans on free Gemini Pro for harder tasks, decide before Friday: upgrade to AI Pro/Ultra, move that work to another vendor, or route it through a local setup.",
+   "sourceUrl": "https://support.google.com/gemini/answer/17004136",
+   "sourceLabel": "Google Gemini help — Changes to Gemini model access and limits",
+   "detectedAt": "2026-10-07"
+  },
   {
    "id": "chg-20261005-xai-pricing-cb8668",
    "vendorId": "xai",
