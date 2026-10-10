@@ -37,7 +37,7 @@ export default function OnboardingPage() {
       deliveryDay,
       tierId: tier.id,
       createdAt: new Date().toISOString(),
-      status: "pending-shopify",
+      status: "active",
     };
     await beginCheckout(sub);
     setSaving(false);
@@ -51,10 +51,9 @@ export default function OnboardingPage() {
           <p className="kicker">You're on the radar</p>
           <h2>Your stack is saved, {company}.</h2>
           <p className="sub">
-            We've recorded your {selected.length} vendor{selected.length === 1 ? "" : "s"} on the{" "}
-            <strong style={{ color: "var(--text)" }}>{tier.name}</strong> tier (${tier.monthlyUsd}/month) with
-            delivery every {deliveryDay}. Checkout opens the moment payments are connected — your first brief
-            follows the next {deliveryDay} after that.
+            We've recorded your {selected.length} vendor{selected.length === 1 ? \"\" : \"s\"} on the{\" \"}
+            <strong style={{ color: \"var(--text)\" }}>{tier.name}</strong> plan — free, with
+            delivery every {deliveryDay}. Your first brief follows the next {deliveryDay}.
           </p>
           <div className="hero-actions">
             <Link href="/sample" className="button-primary">
@@ -112,7 +111,7 @@ export default function OnboardingPage() {
               <h3 style={{ marginTop: 0 }}>2 — The AI vendors you use</h3>
               <p style={{ color: "var(--muted)" }}>
                 Selected: <strong style={{ color: "var(--text)" }}>{selected.length}</strong> →{" "}
-                <strong style={{ color: "var(--text)" }}>{tier.name}</strong> (${tier.monthlyUsd}/month
+                <strong style={{ color: "var(--text)" }}>{tier.name}</strong> (free
                 {tier.vendorLimit ? `, up to ${tier.vendorLimit} vendors` : ", unlimited vendors"})
               </p>
               {VENDOR_CATEGORIES.map((cat) => (
@@ -168,7 +167,7 @@ export default function OnboardingPage() {
                   <tr><th>Industry</th><td>{industry}</td></tr>
                   <tr><th>Vendors tracked</th><td>{selected.length} — {selected.map((id) => VENDORS.find((v) => v.id === id)?.name).filter(Boolean).join(", ")}</td></tr>
                   <tr><th>Delivery</th><td>Every {deliveryDay}</td></tr>
-                  <tr><th>Tier</th><td>{tier.name} — ${tier.monthlyUsd}/month</td></tr>
+                  <tr><th>Tier</th><td>{tier.name} — free</td></tr>
                 </tbody>
               </table>
               <div className="notice">
@@ -205,7 +204,7 @@ export default function OnboardingPage() {
         </div>
 
         <p style={{ color: "var(--muted)", marginTop: 16, fontSize: "0.9rem" }}>
-          Tiers scale with vendor count: {TIERS.map((t) => `${t.name} $${t.monthlyUsd}`).join(" · ")}. Switch
+          Plans are free and scale with vendor count: {TIERS.map((t) => `${t.name}`).join(" · ")}. Switch
           tiers anytime as your stack grows.
         </p>
       </div>

@@ -40,14 +40,6 @@ export default function OwnerPage() {
     [included],
   );
 
-  const mrr = useMemo(() => {
-    const demo = DEMO_SUBS.reduce((sum, s) => {
-      const t = TIERS.find((x) => x.id === s.tierId);
-      return sum + (t ? t.monthlyUsd : 0);
-    }, 0);
-    return demo;
-  }, []);
-
   return (
     <section className="section" style={{ borderTop: "none" }}>
       <div className="container">
@@ -55,7 +47,7 @@ export default function OwnerPage() {
         <h2>This week's radar, before it ships</h2>
         <p className="sub">
           The low-oversight control room: review detected changes, approve the brief, and keep an eye on
-          subscribers.{" "}
+          sign-ups.{" "}
           {HAS_LIVE_QUEUE ? "Reviewing live pipeline items below." : "Demo data below until the first live run."}
         </p>
 
@@ -106,11 +98,7 @@ export default function OwnerPage() {
 
           <div>
             <div className="card" style={{ marginBottom: 20 }}>
-              <h3>Subscribers</h3>
-              <p style={{ color: "var(--muted)" }}>
-                Demo MRR <strong style={{ color: "var(--text)" }}>${mrr}/mo</strong> across {DEMO_SUBS.length}{" "}
-                active companies.
-              </p>
+              <h3>Sign-ups</h3>
               <table className="subs">
                 <thead>
                   <tr>
@@ -134,15 +122,14 @@ export default function OwnerPage() {
                       <td>{s.company}</td>
                       <td>{s.vendorIds.length}</td>
                       <td>{TIERS.find((t) => t.id === s.tierId)?.name ?? s.tierId}</td>
-                      <td>pending checkout</td>
+                      <td>{s.status}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
               {localSubs.length === 0 && (
                 <p style={{ color: "var(--muted)", fontSize: "0.9rem", marginTop: 10 }}>
-                  New sign-ups from the onboarding flow appear here as “pending checkout” until their Shopify
-                  subscription activates.
+                  New sign-ups from the onboarding flow appear here as active immediately — the service is free.
                 </p>
               )}
             </div>
@@ -161,7 +148,7 @@ export default function OwnerPage() {
                     </td>
                   </tr>
                   <tr><th>Brief composer</th><td>Draft → owner review → send</td></tr>
-                  <tr><th>Payments</th><td>Shopify — live (shop.aichangeradar.com)</td></tr>
+                  <tr><th>Payments</th><td>None — the service is free and open source</td></tr>
                 </tbody>
               </table>
             </div>

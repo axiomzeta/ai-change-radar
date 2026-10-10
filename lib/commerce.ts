@@ -1,16 +1,8 @@
 /**
- * Commerce boundary.
+ * Registration boundary.
  *
- * AI Change Radar is a headless Shopify store: Shopify owns the tier
- * products, subscription selling plans, checkout, and customer accounts;
- * this app owns the marketing site, onboarding, and brief delivery.
- *
- * Wiring status: checkout is live-ready. When SHOPIFY_STORE_DOMAIN +
- * SHOPIFY_TIER_MAP are set (see lib/shopify/config.ts), onboarding POSTs to
- * /api/checkout and redirects the customer to Shopify's hosted checkout with
- * the tier's selling plan applied. Until then, submissions persist locally
- * (localStorage) as "pending-shopify" so the full flow — including the owner
- * view — works end-to-end.
+ * AI Change Radar is free and open source. There is no checkout: onboarding
+ * submissions are stored locally and the company is immediately active.
  */
 
 export interface OnboardingSubmission {
@@ -21,7 +13,7 @@ export interface OnboardingSubmission {
   deliveryDay: string;
   tierId: string;
   createdAt: string;
-  status: "pending-shopify" | "active" | "paused";
+  status: "active" | "paused";
 }
 
 const STORAGE_KEY = "acr.onboardings.v1";
@@ -44,26 +36,11 @@ export function saveLocalOnboarding(sub: OnboardingSubmission): void {
 }
 
 /**
- * Begin checkout for a completed onboarding form.
- * Returns the Shopify checkout URL when configured (caller should redirect),
- * or null when the store isn't connected yet (submission stays pending).
+ * Register a completed onboarding form. Free: the submission is stored
+ * locally and marked active immediately. Kept async for API compatibility.
  */
 export async function beginCheckout(sub: OnboardingSubmission): Promise<{ checkoutUrl: string | null }> {
-  saveLocalOnboarding(sub);
-  try {
-    const res = await fetch("/api/checkout", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(sub),
-    });
-    if (!res.ok) return { checkoutUrl: null };
-    const data = (await res.json()) as { checkoutUrl?: string | null };
-    if (data.checkoutUrl) {
-      window.location.href = data.checkoutUrl;
-      return { checkoutUrl: data.checkoutUrl };
-    }
-  } catch {
-    // Network/config issue — fall through to the local pending flow.
-  }
+  saveLocalOnboarding({ ...sub, status: "active" });
   return { checkoutUrl: null };
 }
+

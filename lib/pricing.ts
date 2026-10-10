@@ -1,12 +1,10 @@
 /**
- * Pricing is a working hypothesis (per the business plan): tiers scale with
- * how many vendors a customer tracks. Edit prices here only — every surface
- * (landing page, onboarding, owner view) reads from this file.
+ * Plans are free and scale with how many vendors a company tracks.
+ * Every surface (landing page, onboarding, owner view) reads from this file.
  */
 export interface Tier {
   id: string;
   name: string;
-  monthlyUsd: number;
   vendorLimit: number | null; // null = unlimited
   tagline: string;
   features: string[];
@@ -17,7 +15,6 @@ export const TIERS: Tier[] = [
   {
     id: "radar-5",
     name: "Radar 5",
-    monthlyUsd: 29,
     vendorLimit: 5,
     tagline: "For a focused stack",
     features: [
@@ -30,7 +27,6 @@ export const TIERS: Tier[] = [
   {
     id: "radar-15",
     name: "Radar 15",
-    monthlyUsd: 79,
     vendorLimit: 15,
     tagline: "For most SMB stacks",
     features: [
@@ -44,7 +40,6 @@ export const TIERS: Tier[] = [
   {
     id: "radar-all",
     name: "Radar Unlimited",
-    monthlyUsd: 199,
     vendorLimit: null,
     tagline: "For AI-heavy operations",
     features: [

@@ -175,17 +175,16 @@ export default function HomePage() {
 
       <section className="section" id="pricing">
         <div className="container">
-          <p className="kicker">Pricing</p>
-          <h2>Priced by the size of your stack</h2>
-          <p className="sub">One subscription per company. Every tier gets the full weekly brief for its vendors.</p>
+          <p className="kicker">Free plans</p>
+          <h2>Free, sized to your stack</h2>
+          <p className="sub">Free for every company. Every plan gets the full weekly brief for its vendors.</p>
           <div className="pricing-grid">
             {TIERS.map((tier) => (
               <div key={tier.id} className={`card price-card${tier.highlighted ? " featured" : ""}`}>
                 <h3>{tier.name}</h3>
                 <p style={{ color: "var(--muted)" }}>{tier.tagline}</p>
                 <p className="price">
-                  ${tier.monthlyUsd}
-                  <small> / month</small>
+                  Free
                 </p>
                 <ul>
                   {tier.features.map((f) => (
