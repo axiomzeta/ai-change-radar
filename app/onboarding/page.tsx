@@ -51,8 +51,8 @@ export default function OnboardingPage() {
           <p className="kicker">You're on the radar</p>
           <h2>Your stack is saved, {company}.</h2>
           <p className="sub">
-            We've recorded your {selected.length} vendor{selected.length === 1 ? \"\" : \"s\"} on the{\" \"}
-            <strong style={{ color: \"var(--text)\" }}>{tier.name}</strong> plan — free, with
+            We've recorded your {selected.length} vendor{selected.length === 1 ? "" : "s"} on the{" "}
+            <strong style={{ color: "var(--text)" }}>{tier.name}</strong> plan — free, with
             delivery every {deliveryDay}. Your first brief follows the next {deliveryDay}.
           </p>
           <div className="hero-actions">
