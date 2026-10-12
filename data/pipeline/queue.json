@@ -3,6 +3,569 @@
   "origin": "live-diff",
   "status": "pending",
   "item": {
+   "id": "chg-20261012-canva-magic-pricing-7a7925",
+   "vendorId": "canva-magic",
+   "vendorName": "Canva Magic Studio",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Add-on: Fast-track your creative vision with AI Pass. Unlock 40x more AI than Canva Pro - or 20x more than Canva Business - to use across…",
+   "whatChanged": "Canva Magic Studio updated its pricing page.",
+   "whoIsAffected": "Anyone paying for Canva Magic Studio, especially at renewal.",
+   "nextStep": "Open the Canva Magic Studio pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.canva.com/pricing/",
+   "sourceLabel": "Canva Magic Studio pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-canva-magic-product-be9745",
+   "vendorId": "canva-magic",
+   "vendorName": "Canva Magic Studio",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Canva's Executive Creative Director reflects on Day 4 at Cannes Lions, making the case that in a world where the tools keep changing, the…",
+   "whatChanged": "Day 3 at Cannes: Originality, imagination, and the brands built to last ### Day 4 at Cannes: The brands people remember",
+   "whoIsAffected": "Teams using Canva Magic Studio day to day.",
+   "nextStep": "Skim the Canva Magic Studio change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://www.canva.com/newsroom/",
+   "sourceLabel": "Canva Magic Studio changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-cursor-product-25db47",
+   "vendorId": "cursor",
+   "vendorName": "Cursor",
+   "kind": "product",
+   "severity": "act",
+   "headline": "A Project runs on its own computer in the cloud, so closing your laptop doesn't stop it. Each Project maintains a set of files that sync…",
+   "whatChanged": "Security Review looks for injection across SQL, command, and template surfaces, authentication and authorization bypasses, secrets and credentials committed to source, SSRF and unvalidated redirects, unsafe deserialization, and dependency changes that introduce known vulnerabilities. Download the Cursor iOS app and sign in. Computers on your account appear in the app automatically. Tap your computer in the app and approve your pairing request in the Cursor desktop app. Your l",
+   "whoIsAffected": "Teams using Cursor day to day.",
+   "nextStep": "Skim the Cursor change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://cursor.com/changelog",
+   "sourceLabel": "Cursor changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-hubspot-ai-product-616320",
+   "vendorId": "hubspot-ai",
+   "vendorName": "HubSpot Breeze AI",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "- Your HubSpot Context, Ready to Work in ChatGPT: HubSpot Joins OpenAI's New Small Business Collection — Releases and Updates, September…",
+   "whatChanged": "- Introducing the AI Search Sensor Embeddable Widget: Bring AEO Insights to Your Website — Releases and Updates, September 2, 2026 - [September 10] Group Demo: AI Agents That Enrich, Qualify, and Prioritize Your Pipeline — Webinars, August 27, 2026",
+   "whoIsAffected": "Teams using HubSpot Breeze AI day to day.",
+   "nextStep": "Skim the HubSpot Breeze AI change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://www.hubspot.com/product-updates",
+   "sourceLabel": "HubSpot Breeze AI changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-xai-pricing-b7f56e",
+   "vendorId": "xai",
+   "vendorName": "xAI",
+   "kind": "pricing",
+   "severity": "act",
+   "headline": "Is there an enterprise API for Grok? Yes. Enterprise controls include SSO, audit logging, SOC 2, HIPAA-eligible deployments with a BAA,…",
+   "whatChanged": "Which Grok models are available in the API? grok-4.7, grok-4.6, grok-4.5 for text, reasoning, and coding, plus the Grok Imagine and Grok Voice model families. Older models are retired on a published schedule. Can I use Grok through my cloud provider? Yes. Grok models are offered in the AI catalogs of the major clouds, including Microsoft, Oracle, Google, and Amazon platforms, alongside the native SpaceXSI API.",
+   "whoIsAffected": "Anyone paying for xAI, especially at renewal.",
+   "nextStep": "Open the xAI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://x.ai/api",
+   "sourceLabel": "xAI pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-openai-product-a65b79",
+   "vendorId": "openai",
+   "vendorName": "OpenAI",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Added Ultrafast mode for GPT-6.1 Sol in the Responses API. Use gpt-6.1-sol with service_tier: \"ultrafast\" to reduce the time between…",
+   "whatChanged": "Simplified API usage tiers from five to three: Build, Launch, and Grow. Organizations automatically upgrade as total credit purchases reach tier minimums. See usage tiers for monthly usage limits and how to view rate limits for each model. Released the Decisions API in beta with gpt-6-luna . Turn text and images into typed answers 10x faster than the Responses API.",
+   "whoIsAffected": "Teams using OpenAI day to day.",
+   "nextStep": "Skim the OpenAI change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://platform.openai.com/docs/changelog",
+   "sourceLabel": "OpenAI changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-anthropic-product-93d019",
+   "vendorId": "anthropic",
+   "vendorName": "Anthropic",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "The session viewer in the Claude Console has been redesigned with a timeline minimap, a transcript grouped by model request, and an…",
+   "whatChanged": "We've lowered the price of prompt cache reads on Claude Sonnet 5.5 from $0.20 USD to $0.10 USD per million tokens: 0.05x the base input price instead of 0.1x. Cache writes and all other prices are unchanged. See Prompt caching pricing . On Claude Fable 5 and Claude Mythos 5, adaptive thinking is the only thinking mode: thinking: {\"type\": \"disabled\"} is not supported, and manual extended thinking budgets and assistant prefill are not supported (both return a 400 error).",
+   "whoIsAffected": "Teams using Anthropic day to day.",
+   "nextStep": "Skim the Anthropic change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://docs.anthropic.com/en/release-notes/api",
+   "sourceLabel": "Anthropic changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-google-gemini-product-8ecc46",
+   "vendorId": "google-gemini",
+   "vendorName": "Google Gemini",
+   "kind": "deprecation",
+   "severity": "act",
+   "headline": "Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are…",
+   "whatChanged": "Deprecation announcement : The experimental GMP Contextual View tool (a fixed interface for Grounding with Google Maps outputs) will shut down on June 15, 2026 : AI Studio. Existing accounts may be affected; read the Billing documentation for more information.",
+   "whoIsAffected": "Anyone pinned to older Google Gemini features, models, or API versions.",
+   "nextStep": "Find where you use the retiring Google Gemini item and schedule the switch before the cutoff date.",
+   "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
+   "sourceLabel": "Google Gemini changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-anthropic-pricing-4b436b",
+   "vendorId": "anthropic",
+   "vendorName": "Anthropic",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "The Pro plan gives you everything in a Free plan with more usage and more of Claude's capabilities. That includes Claude Code, along with…",
+   "whatChanged": "$100 to $200/month in API credits to build on the Claude Platform † Up to $500 per month in pooled API credits †",
+   "whoIsAffected": "Anyone paying for Anthropic, especially at renewal.",
+   "nextStep": "Open the Anthropic pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.anthropic.com/pricing",
+   "sourceLabel": "Anthropic pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-google-gemini-pricing-d041d3",
+   "vendorId": "google-gemini",
+   "vendorName": "Google Gemini",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "* 圖片輸出費用為每 100 萬個詞元 $30 美元 (標準) 和每 100 萬個詞元 $15 美元 (批次)。輸出 1K (1024x1024 像素) 圖片會消耗 1120 個權杖，每張圖片的費用為 $0.0336 美元。2K (2048x2048 像素) 的輸出圖片會消耗…",
+   "whatChanged": "輸出 0.5K (512 像素) 的圖片會消耗 747 個權杖，每張圖片的費用相當於 $0.045 美元。輸出 1K (1024x1024 像素) 圖片會消耗 1120 個權杖，每張圖片相當於 $0.067 美元。輸出 2K (2048x2048 像素) 圖片會消耗 1680 個權杖，每張圖片相當於 $0.101 美元。輸出 4K (4096x4096 像素) 圖片會消耗 2520 個權杖，每張圖片相當於 $0.151 美元。 ** 圖片輸出費用為每 1,000,000 個權杖 $120 美元。輸出圖片的解析度從 1024x1024 像素 (1K) 到 2048x2048 像素 (2K) 皆為 1120 個權杖，相當於每張圖片 $0.134 美元。輸出圖片尺寸上限為 4096x4096 像素 (4K)，每張圖片會消耗 2000 個權杖，相當於 $0.24 美元。",
+   "whoIsAffected": "Anyone paying for Google Gemini, especially at renewal.",
+   "nextStep": "Open the Google Gemini pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://ai.google.dev/pricing",
+   "sourceLabel": "Google Gemini pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-google-gemini-security-72a8bd",
+   "vendorId": "google-gemini",
+   "vendorName": "Google Gemini",
+   "kind": "security",
+   "severity": "note",
+   "headline": "Modernize, automate, and scale your application and data portfolio using enterprise AI, intelligent engineering practices, and cloud-native…",
+   "whatChanged": "Migrate core systems rapidly and modernize enterprise workloads with AI-powered infrastructure and automated cloud solutions. Enterprise-ready generative AI and agents to accelerate innovation across your organization.",
+   "whoIsAffected": "Google Gemini admins and whoever owns security/compliance.",
+   "nextStep": "Read the Google Gemini security note and confirm your settings still match your policy.",
+   "sourceUrl": "https://cloud.google.com/trust-center",
+   "sourceLabel": "Google Gemini security page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-aws-bedrock-product-7884e0",
+   "vendorId": "aws-bedrock",
+   "vendorName": "AWS Bedrock",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Kimi K3 is now available through India geographic cross-Region inference (the in.moonshotai.kimi-k3 inference profile) in the Asia Pacific…",
+   "whatChanged": "Added India geographic cross-Region inference for Kimi K3",
+   "whoIsAffected": "Teams using AWS Bedrock day to day.",
+   "nextStep": "Skim the AWS Bedrock change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html",
+   "sourceLabel": "AWS Bedrock changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-aws-bedrock-pricing-bac2b0",
+   "vendorId": "aws-bedrock",
+   "vendorName": "AWS Bedrock",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Amazon Nova 2.5 Sonic Speech {priceOf!bedrock/cHVibGljLzBiN2VhYWViLWNhMjAtNGI2Yi05YzE3LWVhYTk2OTljNGJjNy8xOQ!XDj-3WRJaApMNYAPgJbOrDjTxseuiUK…",
+   "whatChanged": "Amazon Nova 2 Sonic Speech {priceOf!bedrock/cHVibGljLzBiN2VhYWViLWNhMjAtNGI2Yi05YzE3LWVhYTk2OTljNGJjNy8xOQ!oq4MEhmwqQPzXb1dsf6lBenhsFTV2NkoNd7HTFYzkh0!*!1000} {priceOf!bedrock/cHVibGljLzBiN2VhYWViLWNhMjAtNGI2Yi05YzE3LWVhYTk2OTljNGJjNy8xOQ!FrElXdyhZHkP8z043duhiP-f8S3ZEa5qLCWJMkHycVU!*!1000!opt} Amazon Nova 2.5 Sonic Text {priceOf!bedrock/cHVibGljLzBiN2VhYWViLWNhMjAtNGI2Yi05YzE3LWVhYTk2OTljNGJjNy8xOQ!_13WiVZ3-bQ8KTAWdYT9PgilqW5rYRSDgrKOFwvJBfg!*!1000} {priceOf!bedrock/cHVibGljL",
+   "whoIsAffected": "Anyone paying for AWS Bedrock, especially at renewal.",
+   "nextStep": "Open the AWS Bedrock pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://aws.amazon.com/bedrock/pricing/",
+   "sourceLabel": "AWS Bedrock pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-mistral-pricing-d16594",
+   "vendorId": "mistral",
+   "vendorName": "Mistral AI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Create, edit, and share or download your presentations.",
+   "whatChanged": "Create, edit, and share or download your spreadsheets. Research Sovereign AI Cloud Customers Company",
+   "whoIsAffected": "Anyone paying for Mistral AI, especially at renewal.",
+   "nextStep": "Open the Mistral AI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://mistral.ai/pricing",
+   "sourceLabel": "Mistral AI pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-mistral-product-419cdc",
+   "vendorId": "mistral",
+   "vendorName": "Mistral AI",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Mistral Large 4 ( mistral-large-4 ) is now available in Public Preview. For details, see the Mistral Large 4 model card . MODEL RELEASED",
+   "whatChanged": "Mistral Large 4 is an open-weight, general-purpose multimodal model with a Mixture-of-Experts architecture and a 1M context window. Launch pricing: 50% off for 2 weeks.",
+   "whoIsAffected": "Teams using Mistral AI day to day.",
+   "nextStep": "Skim the Mistral AI change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://docs.mistral.ai/getting-started/changelog/",
+   "sourceLabel": "Mistral AI changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-cohere-pricing-41b845",
+   "vendorId": "cohere",
+   "vendorName": "Cohere",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "North 2: Cohere's latest platform update — with 15+ new features",
+   "whatChanged": "Skip to content Introducing North 2: AI without compromises North 2: Enterprise AI without compromises",
+   "whoIsAffected": "Anyone paying for Cohere, especially at renewal.",
+   "nextStep": "Open the Cohere pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://cohere.com/pricing",
+   "sourceLabel": "Cohere pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-cohere-product-b40278",
+   "vendorId": "cohere",
+   "vendorName": "Cohere",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Release Notes | Cohere Learn more )\"> For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to…",
+   "whatChanged": "Skip to navigation This page is for version v2 API (default). For other versions, use one of these documentation indexes:",
+   "whoIsAffected": "Teams using Cohere day to day.",
+   "nextStep": "Skim the Cohere change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://docs.cohere.com/changelog",
+   "sourceLabel": "Cohere changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-ms365-copilot-product-2c8379",
+   "vendorId": "ms365-copilot",
+   "vendorName": "Microsoft 365 Copilot",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "What changed: Previously, Understanding the impact of copilot usage on employee experience outcomes required customers to take the data out…",
+   "whatChanged": "What changed: The model selector in Copilot Chat now includes GPT-5.2. Users can pick Quick Response for immediate answers or Think Deeper for more thorough reasoning. GPT-5.2 delivers better instruction following, improved math and coding performance, and clearer explanations compared to previous models. What changed: Organizations can now optionally customize the Employee Self-Service agent landing page with branding and commonly used resources. If no customization is appli",
+   "whoIsAffected": "Teams using Microsoft 365 Copilot day to day.",
+   "nextStep": "Skim the Microsoft 365 Copilot change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://learn.microsoft.com/en-us/microsoft-365-copilot/release-notes",
+   "sourceLabel": "Microsoft 365 Copilot changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-workspace-gemini-pricing-ef3938",
+   "vendorId": "workspace-gemini",
+   "vendorName": "Google Workspace Gemini",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "sell Get up to 50% off your first 3 months of Google Workspace. Offer valid for a limited time. Discount applied at checkout.",
+   "whatChanged": "Chat with Gemini on web or mobile Gemini AI assistant from Google",
+   "whoIsAffected": "Anyone paying for Google Workspace Gemini, especially at renewal.",
+   "nextStep": "Open the Google Workspace Gemini pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://workspace.google.com/pricing",
+   "sourceLabel": "Google Workspace Gemini pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-ms365-copilot-pricing-e99eca",
+   "vendorId": "ms365-copilot",
+   "vendorName": "Microsoft 365 Copilot",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Microsoft Copilot Plans and Pricing—AI for Business | Microsoft 365 This is the Trace Id: 77f9b55876087e126026cfa0fb915e48",
+   "whatChanged": "Microsoft 365 Copilot updated its pricing page.",
+   "whoIsAffected": "Anyone paying for Microsoft 365 Copilot, especially at renewal.",
+   "nextStep": "Open the Microsoft 365 Copilot pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+   "sourceLabel": "Microsoft 365 Copilot pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-notion-ai-product-04ffe7",
+   "vendorId": "notion-ai",
+   "vendorName": "Notion AI",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Bring everything into one system of record.",
+   "whatChanged": "Get answers, instantly—with citations. Keep work moving 24/7 with agents.",
+   "whoIsAffected": "Teams using Notion AI day to day.",
+   "nextStep": "Skim the Notion AI change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://www.notion.com/releases",
+   "sourceLabel": "Notion AI changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-notion-ai-pricing-04ffe7",
+   "vendorId": "notion-ai",
+   "vendorName": "Notion AI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Bring everything into one system of record.",
+   "whatChanged": "Get answers, instantly—with citations. Keep work moving 24/7 with agents.",
+   "whoIsAffected": "Anyone paying for Notion AI, especially at renewal.",
+   "nextStep": "Open the Notion AI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.notion.com/pricing",
+   "sourceLabel": "Notion AI pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-slack-ai-pricing-2252b2",
+   "vendorId": "slack-ai",
+   "vendorName": "Slack AI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "What's new See latest feature releases Slack Marketplace Browse over 2,600 apps",
+   "whatChanged": "Agentic Platform All your people, apps, and agents Template gallery Start work faster with templates",
+   "whoIsAffected": "Anyone paying for Slack AI, especially at renewal.",
+   "nextStep": "Open the Slack AI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://slack.com/pricing",
+   "sourceLabel": "Slack AI pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-zendesk-ai-pricing-285451",
+   "vendorId": "zendesk-ai",
+   "vendorName": "Zendesk AI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Merging suggestions displays tickets submitted by the same requester two weeks before and after the current ticket was created.",
+   "whatChanged": "Ticket summaries provide a quick recap of public comments helping agents get up to speed and respond to customers faster. Similar tickets display related tickets giving agents guidance on how they have been addressed in the past.",
+   "whoIsAffected": "Anyone paying for Zendesk AI, especially at renewal.",
+   "nextStep": "Open the Zendesk AI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.zendesk.com/pricing/",
+   "sourceLabel": "Zendesk AI pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-intercom-fin-pricing-4797ed",
+   "vendorId": "intercom-fin",
+   "vendorName": "Intercom Fin",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Pro is an optional add-on at $100/month , which includes analysis of 500 conversations/month and 6,000 credits per month.",
+   "whatChanged": "Intercom Fin updated its pricing page.",
+   "whoIsAffected": "Anyone paying for Intercom Fin, especially at renewal.",
+   "nextStep": "Open the Intercom Fin pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.intercom.com/pricing",
+   "sourceLabel": "Intercom Fin pricing page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-intercom-fin-product-786613",
+   "vendorId": "intercom-fin",
+   "vendorName": "Intercom Fin",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Manage and convert personal macros to shared; create macros with fill-in fields",
+   "whatChanged": "Teammates with 'Can manage shared macros' permission can now view, convert to shared, or delete personal macros in Macro settings. Additionally, the macro editor now includes an 'Insert field' control to create macros with fill-in fields.",
+   "whoIsAffected": "Teams using Intercom Fin day to day.",
+   "nextStep": "Review current macro usage and permissions to leverage new management and fill-in field options.",
+   "sourceUrl": "https://www.intercom.com/changes",
+   "sourceLabel": "Intercom Fin changelog page",
+   "detectedAt": "2026-10-12"
+  },
+  "polished": true
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-github-copilot-product-d6c6ff",
+   "vendorId": "github-copilot",
+   "vendorName": "GitHub Copilot",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Copilot usage metrics restored; new controls and chat in Copilot for JetBrains",
+   "whatChanged": "Agent activity in Copilot usage metrics is restored with an IDE update. Copilot for JetBrains also received new controls and chat improvements.",
+   "whoIsAffected": "Teams using GitHub Copilot day to day.",
+   "nextStep": "Update your IDE to restore agent activity in Copilot usage metrics.",
+   "sourceUrl": "https://github.blog/changelog/label/copilot/",
+   "sourceLabel": "GitHub Copilot changelog page",
+   "detectedAt": "2026-10-12"
+  },
+  "polished": true
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-runway-pricing-16ee7c",
+   "vendorId": "runway",
+   "vendorName": "Runway",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Runway pricing page updated",
+   "whatChanged": "Runway has updated its pricing page. Review the page for potential changes to your plan.",
+   "whoIsAffected": "Anyone paying for Runway, especially at renewal.",
+   "nextStep": "Open the Runway pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://runwayml.com/pricing",
+   "sourceLabel": "Runway pricing page",
+   "detectedAt": "2026-10-12"
+  },
+  "polished": true
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-replit-pricing-fc2c05",
+   "vendorId": "replit",
+   "vendorName": "Replit",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Replit pricing page updated",
+   "whatChanged": "Replit has updated its pricing page. Review the page for potential changes to your plan.",
+   "whoIsAffected": "Anyone paying for Replit, especially at renewal.",
+   "nextStep": "Open the Replit pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://replit.com/pricing",
+   "sourceLabel": "Replit pricing page",
+   "detectedAt": "2026-10-12"
+  },
+  "polished": true
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-vercel-pricing-b5711d",
+   "vendorId": "vercel",
+   "vendorName": "Vercel",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Vercel pricing page updated",
+   "whatChanged": "Vercel has updated its pricing page. Review the page for potential changes to your plan.",
+   "whoIsAffected": "Anyone paying for Vercel, especially at renewal.",
+   "nextStep": "Open the Vercel pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://vercel.com/pricing",
+   "sourceLabel": "Vercel pricing page",
+   "detectedAt": "2026-10-12"
+  },
+  "polished": true
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261012-vercel-product-fb3698",
+   "vendorId": "vercel",
+   "vendorName": "Vercel",
+   "kind": "policy",
+   "severity": "fyi",
+   "headline": "Set skipMiddlewareRequestBody to stop forwarding the client request body to Routing Middleware, reducing Fast Origin Transfer usage and…",
+   "whatChanged": "Existing Pro teams will pay $0.10 per GB-month for Deployment Storage and Functions Storage, and the retention window moves to 30 days on October 23. Call Microsoft's Decision-1 through Vercel AI Gateway with one API key to classify text, route requests, and track usage and spend",
+   "whoIsAffected": "Vercel account owners and whoever owns vendor policy.",
+   "nextStep": "Have whoever owns Vercel policy review the update against your current agreements.",
+   "sourceUrl": "https://vercel.com/changelog",
+   "sourceLabel": "Vercel changelog page",
+   "detectedAt": "2026-10-12"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
    "id": "chg-20261005-adobe-firefly-product-a8aba0",
    "vendorId": "adobe-firefly",
    "vendorName": "Adobe Firefly",
