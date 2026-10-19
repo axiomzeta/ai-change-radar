@@ -49,7 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <strong>AI Change Radar</strong> — every AI vendor change that matters, once a week.
               </p>
               <p className="footer-note">
-                By <a href="https://axiomzeta-innovations.com" target="_blank" rel="noreferrer">Axiom Zeta Innovations</a>. Built on public vendor sources. Cancel anytime.
+                By <a href="https://axiomzetainnovations.com" target="_blank" rel="noreferrer">Axiom Zeta Innovations</a>. Built on public vendor sources. Cancel anytime.
               </p>
             </div>
           </footer>
