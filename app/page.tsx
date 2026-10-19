@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { TIERS } from "@/lib/pricing";
+import { TIERS, NAVIGATOR_SUBSCRIPTION } from "@/lib/pricing";
+import NavigatorSubscribe from "@/components/NavigatorSubscribe";
 import { VENDORS, VENDOR_CATEGORIES } from "@/lib/vendors";
 import { SAMPLE_CHANGES, SEVERITY_LABEL, KIND_LABEL } from "@/lib/radar";
 
@@ -169,6 +170,16 @@ export default function HomePage() {
                 </a>
               </p>
             </div>
+          </div>
+          <div className="card price-card featured" id="navigator-subscribe" style={{ marginTop: 20, scrollMarginTop: 80 }}>
+            <h3>{NAVIGATOR_SUBSCRIPTION.name} — ${NAVIGATOR_SUBSCRIPTION.monthlyUsd}<small> / month</small></h3>
+            <p style={{ color: "var(--muted)" }}>{NAVIGATOR_SUBSCRIPTION.tagline} · paid subscription</p>
+            <ul>
+              {NAVIGATOR_SUBSCRIPTION.features.map((f) => (
+                <li key={f}>{f}</li>
+              ))}
+            </ul>
+            <NavigatorSubscribe />
           </div>
         </div>
       </section>

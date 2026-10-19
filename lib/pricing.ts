@@ -57,3 +57,22 @@ export function tierForVendorCount(count: number): Tier {
   }
   return TIERS[TIERS.length - 1];
 }
+
+/**
+ * AZxAI Navigator — the premium action-layer companion to AI Change Radar.
+ * Sold as its own subscription (not a vendor-count tier): the checkout flow
+ * is the same Shopify cart permalink keyed by tier id "navigator".
+ */
+export const NAVIGATOR_SUBSCRIPTION = {
+  id: "navigator",
+  name: "AZxAI Navigator",
+  monthlyUsd: 149,
+  tagline: "The premium action layer",
+  features: [
+    "My AI Operations: inventory + dependency map",
+    "Exposure analysis per vendor change",
+    "Decision Sandbox: deterministic versioned scenarios",
+    "Action Workspace: plans, approvals, rehearsals",
+    "Decision History: what worked, what's remembered",
+  ],
+};
