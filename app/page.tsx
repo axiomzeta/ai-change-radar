@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { TIERS, NAVIGATOR_SUBSCRIPTION } from "@/lib/pricing";
 import NavigatorSubscribe from "@/app/components/NavigatorSubscribe";
+import TierSubscribe from "@/app/components/TierSubscribe";
 import { VENDORS, VENDOR_CATEGORIES } from "@/lib/vendors";
 import { SAMPLE_CHANGES, SEVERITY_LABEL, KIND_LABEL } from "@/lib/radar";
 
@@ -186,25 +187,23 @@ export default function HomePage() {
 
       <section className="section" id="pricing">
         <div className="container">
-          <p className="kicker">Free plans</p>
-          <h2>Free, sized to your stack</h2>
-          <p className="sub">Free for every company. Every plan gets the full weekly brief for its vendors.</p>
+          <p className="kicker">Plans</p>
+          <h2>Priced to your stack</h2>
+          <p className="sub">Every plan gets the full weekly brief for its vendors. Cancel anytime.</p>
           <div className="pricing-grid">
             {TIERS.map((tier) => (
               <div key={tier.id} className={`card price-card${tier.highlighted ? " featured" : ""}`}>
                 <h3>{tier.name}</h3>
                 <p style={{ color: "var(--muted)" }}>{tier.tagline}</p>
                 <p className="price">
-                  Free
+                  ${tier.monthlyUsd}<small> / month</small>
                 </p>
                 <ul>
                   {tier.features.map((f) => (
                     <li key={f}>{f}</li>
                   ))}
                 </ul>
-                <Link href="/onboarding" className={tier.highlighted ? "button-primary" : "button-ghost"}>
-                  Start with {tier.name}
-                </Link>
+                <TierSubscribe tierId={tier.id} monthlyUsd={tier.monthlyUsd} storageKey={`radar-pending-${tier.id}`} />
               </div>
             ))}
           </div>

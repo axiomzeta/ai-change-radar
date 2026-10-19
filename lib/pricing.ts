@@ -6,6 +6,7 @@ export interface Tier {
   id: string;
   name: string;
   vendorLimit: number | null; // null = unlimited
+  monthlyUsd: number;
   tagline: string;
   features: string[];
   highlighted?: boolean;
@@ -16,6 +17,7 @@ export const TIERS: Tier[] = [
     id: "radar-5",
     name: "Radar 5",
     vendorLimit: 5,
+    monthlyUsd: 29,
     tagline: "For a focused stack",
     features: [
       "Track up to 5 AI vendors",
@@ -28,6 +30,7 @@ export const TIERS: Tier[] = [
     id: "radar-15",
     name: "Radar 15",
     vendorLimit: 15,
+    monthlyUsd: 79,
     tagline: "For most SMB stacks",
     features: [
       "Track up to 15 AI vendors",
@@ -41,6 +44,7 @@ export const TIERS: Tier[] = [
     id: "radar-all",
     name: "Radar Unlimited",
     vendorLimit: null,
+    monthlyUsd: 199,
     tagline: "For AI-heavy operations",
     features: [
       "Track every vendor we cover",
