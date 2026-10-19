@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { TIERS, NAVIGATOR_SUBSCRIPTION } from "@/lib/pricing";
-import NavigatorSubscribe from "@/components/NavigatorSubscribe";
+import NavigatorSubscribe from "@/app/components/NavigatorSubscribe";
 import { VENDORS, VENDOR_CATEGORIES } from "@/lib/vendors";
 import { SAMPLE_CHANGES, SEVERITY_LABEL, KIND_LABEL } from "@/lib/radar";
 
