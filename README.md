@@ -1,5 +1,7 @@
 # AI Change Radar
 
+> **License: Proprietary — Axiom Zeta Innovations LLC. All rights reserved.** No license is granted to copy, modify, distribute, or use this software. See [LICENSE](LICENSE).
+
 A low-touch subscription service that helps small and midsize companies stay
 on top of changes in the AI tools they use.
 
