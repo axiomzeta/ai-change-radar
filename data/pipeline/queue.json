@@ -3,6 +3,510 @@
   "origin": "live-diff",
   "status": "pending",
   "item": {
+   "id": "chg-20261116-adobe-firefly-product-e2a161",
+   "vendorId": "adobe-firefly",
+   "vendorName": "Adobe Firefly",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Firefly Creative Production for Enterprise overview",
+   "whatChanged": "Edit text in images, preserving visual composition Generate sound effects using your voice as a guide",
+   "whoIsAffected": "Teams using Adobe Firefly day to day.",
+   "nextStep": "Skim the Adobe Firefly change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://helpx.adobe.com/firefly/whats-new.html",
+   "sourceLabel": "Adobe Firefly changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-canva-magic-product-74e081",
+   "vendorId": "canva-magic",
+   "vendorName": "Canva Magic Studio",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "AI + Product Canva expands design with Muse, from Meta. Canva and Meta logos side by side above the headline 'Canva expands design with…",
+   "whatChanged": "Company Updates New campaign asks \"What Will You Canva Today?\" Meet \"What Will You Canva Today\", our new campaign built on a simple idea: Canva is one platform, with endless creative possibilities, each one unmistakably personal. AI + Product The Mattel template collection is here. Design in play with the Mattel logo, Polyville party invitation, Grayskull word search with He-Man, Pingu cards, Parker’s Garage Hot Wheels card, and Barbie.",
+   "whoIsAffected": "Teams using Canva Magic Studio day to day.",
+   "nextStep": "Skim the Canva Magic Studio change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://www.canva.com/newsroom/",
+   "sourceLabel": "Canva Magic Studio changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-hubspot-ai-product-8ca785",
+   "vendorId": "hubspot-ai",
+   "vendorName": "HubSpot Breeze AI",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "New Growth Playbooks: Practical Guides for Clean Data, Connected Revenue, and Faster Deals - Releases and Updates - October 26, 2026",
+   "whatChanged": "Smart Deal Progression: How HubSpot Turns Meeting Conversations into Next Steps - HubSpot Community Blog - October 26, 2026 HubSpot's new design brings your work into focus - Releases and Updates - November 12, 2026 - 295 replies, 19296 views",
+   "whoIsAffected": "Teams using HubSpot Breeze AI day to day.",
+   "nextStep": "Skim the HubSpot Breeze AI change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://www.hubspot.com/product-updates",
+   "sourceLabel": "HubSpot Breeze AI changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-openai-pricing-e182e3",
+   "vendorId": "openai",
+   "vendorName": "OpenAI",
+   "kind": "pricing",
+   "severity": "act",
+   "headline": "Activation and eligibility requirements apply. First grant is prorated. Unused credits expire at the end of the applicable billing cycle.…",
+   "whatChanged": "Advanced data privacy with custom data retention policies, encryption at rest and in transit, and no training on your business data by default. Enterprise-level security and controls, including SCIM, EKM, user analytics, domain verification, and role-based access controls",
+   "whoIsAffected": "Anyone paying for OpenAI, especially at renewal.",
+   "nextStep": "Open the OpenAI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://openai.com/api/pricing/",
+   "sourceLabel": "OpenAI pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-xai-pricing-92e3b5",
+   "vendorId": "xai",
+   "vendorName": "xAI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "grok-4.7 New Our newest flagship model for coding and knowledge work. It works longer on difficult tasks, checks its own work more…",
+   "whatChanged": "Q: Can I use Grok to generate videos, ads, logos, or voiceovers? A: Yes. The Grok Imagine API creates and edits images and video, from logos and product shots to animated campaign clips, and the Grok Voice API handles voiceovers, dubbing, and realtime voice agents. Q: How much does Grok cost through the API? A: SpaceXSI API pricing is usage-based: grok-4.7, the latest flagship, costs $2 per million input tokens and $6 per million output tokens. Full, always-current pricing fo",
+   "whoIsAffected": "Anyone paying for xAI, especially at renewal.",
+   "nextStep": "Open the xAI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://x.ai/api",
+   "sourceLabel": "xAI pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-openai-product-4809ca",
+   "vendorId": "openai",
+   "vendorName": "OpenAI",
+   "kind": "product",
+   "severity": "act",
+   "headline": "Released GPT-Image-2.6 Sunburst and GPT-Image-2.6 Flare for image generation and editing, with adjustable complexity, SVG generation, and…",
+   "whatChanged": "Released GPT-Transcribe for accurate file transcription and final transcripts of committed Realtime turns, along with GPT-Live-Transcribe for low-latency streaming transcription. Use GPT-6 Cyber to investigate vulnerabilities, reproduce them in an authorized test environment, and verify fixes. See Daybreak setup before sending your first request.",
+   "whoIsAffected": "Teams using OpenAI day to day.",
+   "nextStep": "Skim the OpenAI change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://platform.openai.com/docs/changelog",
+   "sourceLabel": "OpenAI changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-anthropic-pricing-77496f",
+   "vendorId": "anthropic",
+   "vendorName": "Anthropic",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Get up to 2.5x faster speeds with fast mode for Opus 5.5 and Fable 5.2 at 2x standard pricing. Learn more .",
+   "whatChanged": "Claude Data, plus Motion, Sheets, and Whiteboards (beta) Organizational level spend controls More information",
+   "whoIsAffected": "Anyone paying for Anthropic, especially at renewal.",
+   "nextStep": "Open the Anthropic pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.anthropic.com/pricing",
+   "sourceLabel": "Anthropic pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-anthropic-product-434560",
+   "vendorId": "anthropic",
+   "vendorName": "Anthropic",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Claude Fable 5.2 and Claude Mythos 5.2 read other models’ thinking blocks on the Claude API and Claude Models on Google Cloud (Google…",
+   "whatChanged": "No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2. When a conversation moves from either one to a model outside this pair, the API drops those blocks. That includes a move to Claude Opus 5.5 or Claude Fable 5.1. The request still succeeds. See Switching models mid-conversation . Claude Fable 5.2 and Claude Mythos 5.2 support computer use through the computer_toolset_20260801 toolset. A request that declares the earlier computer_20251124 tool retu",
+   "whoIsAffected": "Teams using Anthropic day to day.",
+   "nextStep": "Skim the Anthropic change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://docs.anthropic.com/en/release-notes/api",
+   "sourceLabel": "Anthropic changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-aws-bedrock-product-2fa339",
+   "vendorId": "aws-bedrock",
+   "vendorName": "AWS Bedrock",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Added Claude Fable 5.2 and Claude Mythos 5.2",
+   "whatChanged": "AWS Bedrock updated its product page.",
+   "whoIsAffected": "Teams using AWS Bedrock day to day.",
+   "nextStep": "Skim the AWS Bedrock change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html",
+   "sourceLabel": "AWS Bedrock changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-google-gemini-product-1d2e5e",
+   "vendorId": "google-gemini",
+   "vendorName": "Google Gemini",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "you request responses in [JSON format](/api-reference/generate-content/generate-content#request-body).",
+   "whatChanged": "[`xhigh`](/docs/thinking#understanding-thinking-levels) thinking level alongside `low`, [`frequencyPenalty`](/api-reference/generate-content/generate-content#request-body)",
+   "whoIsAffected": "Teams using Google Gemini day to day.",
+   "nextStep": "Skim the Google Gemini change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog",
+   "sourceLabel": "Google Gemini changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-google-gemini-pricing-a6ac88",
+   "vendorId": "google-gemini",
+   "vendorName": "Google Gemini",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Gemini 4 Carbon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and…",
+   "whatChanged": "Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding. {% button href=\"https://aistudio.google.com/prompts/new_chat?model=gemini-4-hydrogen\" variant=\"ais\" %}",
+   "whoIsAffected": "Anyone paying for Google Gemini, especially at renewal.",
+   "nextStep": "Open the Google Gemini pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://ai.google.dev/pricing",
+   "sourceLabel": "Google Gemini pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-aws-bedrock-pricing-d4531f",
+   "vendorId": "aws-bedrock",
+   "vendorName": "AWS Bedrock",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "**Non-GA Models: Access to Claude Mythos models is gated and requires approval. Contact your Anthropic account team to request access on…",
+   "whatChanged": "Go beyond watching with guided labs and live Q&A Region: AWS GovCloud (US-West)",
+   "whoIsAffected": "Anyone paying for AWS Bedrock, especially at renewal.",
+   "nextStep": "Open the AWS Bedrock pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://aws.amazon.com/bedrock/pricing/",
+   "sourceLabel": "AWS Bedrock pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-mistral-pricing-dfd0e8",
+   "vendorId": "mistral",
+   "vendorName": "Mistral AI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Pricing | Mistral Skip to content",
+   "whatChanged": "Mistral AI updated its pricing page.",
+   "whoIsAffected": "Anyone paying for Mistral AI, especially at renewal.",
+   "nextStep": "Open the Mistral AI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://mistral.ai/pricing",
+   "sourceLabel": "Mistral AI pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-cohere-pricing-bd0bac",
+   "vendorId": "cohere",
+   "vendorName": "Cohere",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Cohere Expands Its Sovereign AI Platform with AISLE and cubic",
+   "whatChanged": "Cohere updated its pricing page.",
+   "whoIsAffected": "Anyone paying for Cohere, especially at renewal.",
+   "nextStep": "Open the Cohere pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://cohere.com/pricing",
+   "sourceLabel": "Cohere pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-xai-product-cc7b16",
+   "vendorId": "xai",
+   "vendorName": "xAI",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Reference stored files as image & video inputs — substitute image_file_id , video_file_id , or reference_image_file_ids for URL inputs…",
+   "whatChanged": "Persist image & video outputs to Files — set storage_options on any image or video request to save the generated asset to your Files storage; pair with storage_options.public_url to publish a shareable link in one round trip. See Files API integration for image & video requests . Public URLs and Files API ↔ image & video integration",
+   "whoIsAffected": "Teams using xAI day to day.",
+   "nextStep": "Skim the xAI change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://docs.x.ai/docs/release-notes",
+   "sourceLabel": "xAI changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-ms365-copilot-pricing-c4d4f2",
+   "vendorId": "ms365-copilot",
+   "vendorName": "Microsoft 365 Copilot",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Microsoft Copilot Plans and Pricing—AI for Business | Microsoft 365 This is the Trace Id: b9d560aa9f6f5258610307d4e30dcb8b",
+   "whatChanged": "Microsoft 365 Copilot updated its pricing page.",
+   "whoIsAffected": "Anyone paying for Microsoft 365 Copilot, especially at renewal.",
+   "nextStep": "Open the Microsoft 365 Copilot pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+   "sourceLabel": "Microsoft 365 Copilot pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-notion-ai-pricing-1bdba1",
+   "vendorId": "notion-ai",
+   "vendorName": "Notion AI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "We'll be happy to refund you the full amount (not pro-rated) if you downgrade your subscription within three days of signing up for monthly…",
+   "whatChanged": "If for any reason you're unhappy with Notion, get in touch with Notion support. We'd love to hear your feedback, and will be happy to work with you to create the best experience possible. If you believe you've made a mistake signing up for a paid Notion subscription online or in-app, you can request a refund. Message support for more help with this.",
+   "whoIsAffected": "Anyone paying for Notion AI, especially at renewal.",
+   "nextStep": "Open the Notion AI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.notion.com/pricing",
+   "sourceLabel": "Notion AI pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-slack-ai-pricing-21d211",
+   "vendorId": "slack-ai",
+   "vendorName": "Slack AI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Slackbot Find answers, summarize channels, and work across your apps. 15 messages per user each week. Contact sales to add more.",
+   "whatChanged": "Slackbot Find answers, summarize channels, and work across your apps. Limits vary by plan. Contact sales to add more. Unlimited Slackbot Find answers, summarize channels, and work across your apps. It’s unlimited for your whole team.",
+   "whoIsAffected": "Anyone paying for Slack AI, especially at renewal.",
+   "nextStep": "Open the Slack AI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://slack.com/pricing",
+   "sourceLabel": "Slack AI pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-zendesk-ai-pricing-f60bf9",
+   "vendorId": "zendesk-ai",
+   "vendorName": "Zendesk AI",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Generate complete action flows from plain-language prompts in Admin Copilot. Admin Copilot can build flows with triggers, Zendesk actions,…",
+   "whatChanged": "Adicione um usuário a uma ou várias organizações para aplicar regras com base no grupo ao qual ele pertence. A adição de usuários a várias organizações é útil para fornecedores, supervisores ou funcionários que pertençam a várias unidades de negócios, departamentos ou localizações. As visualizações são uma coleção de tickets baseada no status do ticket, responsável, grupo, ou qualquer outra condição do ticket. A Zendesk inclui visualizações pré-configuradas disponíveis como p",
+   "whoIsAffected": "Anyone paying for Zendesk AI, especially at renewal.",
+   "nextStep": "Open the Zendesk AI pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.zendesk.com/pricing/",
+   "sourceLabel": "Zendesk AI pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-adobe-firefly-pricing-47ac57",
+   "vendorId": "adobe-firefly",
+   "vendorName": "Adobe Firefly",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "https://main--da-cc--adobecom.aem.page/cc-shared/fragments/products/firefly/plans/individuals/compare-plans",
+   "whatChanged": "https://main--da-cc--adobecom.aem.page/cc-shared/fragments/products/firefly/plans/business/compare-plans https://main--da-cc--adobecom.aem.page/cc-shared/fragments/products/firefly/plans/edu/compare-plans",
+   "whoIsAffected": "Anyone paying for Adobe Firefly, especially at renewal.",
+   "nextStep": "Open the Adobe Firefly pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.adobe.com/products/firefly/plans.html",
+   "sourceLabel": "Adobe Firefly pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-intercom-fin-pricing-66e0f3",
+   "vendorId": "intercom-fin",
+   "vendorName": "Intercom Fin",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Startups get 93 % off . Under $10M raised and 15 employees or fewer? Apply now .",
+   "whatChanged": "Startups save 93 % with Early Stage",
+   "whoIsAffected": "Anyone paying for Intercom Fin, especially at renewal.",
+   "nextStep": "Open the Intercom Fin pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://www.intercom.com/pricing",
+   "sourceLabel": "Intercom Fin pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-intercom-fin-product-f923dd",
+   "vendorId": "intercom-fin",
+   "vendorName": "Intercom Fin",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Admins who can manage macros can also delete teammates’ personal macros in bulk. Use Export table to email yourself a CSV of the filtered…",
+   "whatChanged": "Teammates often couldn’t tell whether Fin, a workflow, or a colleague had filled in a conversation attribute — so they second-guessed values or changed them without knowing if they were accurate. Now hovering over any attribute value in the inbox shows who last set it and when. People tend to pick the first answer in a list, which can skew your survey results. You can now show the answers to a multiple choice or dropdown question in random order, so results reflect what peopl",
+   "whoIsAffected": "Teams using Intercom Fin day to day.",
+   "nextStep": "Skim the Intercom Fin change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://www.intercom.com/changes",
+   "sourceLabel": "Intercom Fin changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-runway-product-19629e",
+   "vendorId": "runway",
+   "vendorName": "Runway",
+   "kind": "policy",
+   "severity": "fyi",
+   "headline": "Runway Ads Runway Ads finds your next winning ad for you. It reads your best performers on Meta, Google and TikTok, generates on-brand…",
+   "whatChanged": "App Studio Describe the creative app you need in plain language, and App Studio builds it with Runway’s models, your brand and your files, then hosts it for you. Enterprises get up to 2 months of usage free. Sign by 12/31. See terms Enterprises get up to 2 months of usage free. Sign by 12/31. See terms",
+   "whoIsAffected": "Runway account owners and whoever owns vendor policy.",
+   "nextStep": "Have whoever owns Runway policy review the update against your current agreements.",
+   "sourceUrl": "https://runway.com/changelog",
+   "sourceLabel": "Runway changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-github-copilot-product-3b485a",
+   "vendorId": "github-copilot",
+   "vendorName": "GitHub Copilot",
+   "kind": "deprecation",
+   "severity": "act",
+   "headline": "Upcoming deprecation of selected GitHub Copilot models in December",
+   "whatChanged": "GitHub Enterprise Server support in the GitHub Copilot app GitHub App support for Enterprise Copilot seat management",
+   "whoIsAffected": "Anyone pinned to older GitHub Copilot features, models, or API versions.",
+   "nextStep": "Find where you use the retiring GitHub Copilot item and schedule the switch before the cutoff date.",
+   "sourceUrl": "https://github.blog/changelog/label/copilot/",
+   "sourceLabel": "GitHub Copilot changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-runway-pricing-e4ac52",
+   "vendorId": "runway",
+   "vendorName": "Runway",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Enterprises get up to 2 months of usage free. Sign by 12/31. See terms Enterprises get up to 2 months of usage free. Sign by 12/31. See…",
+   "whatChanged": "Enterprise Sales Login Try Runway",
+   "whoIsAffected": "Anyone paying for Runway, especially at renewal.",
+   "nextStep": "Open the Runway pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://runwayml.com/pricing",
+   "sourceLabel": "Runway pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-github-copilot-pricing-d0489f",
+   "vendorId": "github-copilot",
+   "vendorName": "GitHub Copilot",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Substantial, well-scoped coding tasks, such as fixing a complex bug or making a change across several files, when additional model calls…",
+   "whatChanged": "Tasks requiring the deepest possible reasoning and most thorough analysis. Not selectable by users. Only available in Visual Studio Code inline chat.",
+   "whoIsAffected": "Anyone paying for GitHub Copilot, especially at renewal.",
+   "nextStep": "Open the GitHub Copilot pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://github.com/features/copilot/plans",
+   "sourceLabel": "GitHub Copilot pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-vercel-pricing-86f6bb",
+   "vendorId": "vercel",
+   "vendorName": "Vercel",
+   "kind": "pricing",
+   "severity": "note",
+   "headline": "Our Hobby plan is free and a great way to get started. Pro is designed for professional developers, freelancers, and businesses who need…",
+   "whatChanged": "The perfect starting place for your web app.",
+   "whoIsAffected": "Anyone paying for Vercel, especially at renewal.",
+   "nextStep": "Open the Vercel pricing page and re-check your current plan's cost before the next renewal.",
+   "sourceUrl": "https://vercel.com/pricing",
+   "sourceLabel": "Vercel pricing page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
+   "id": "chg-20261116-vercel-product-9c9d7e",
+   "vendorId": "vercel",
+   "vendorName": "Vercel",
+   "kind": "product",
+   "severity": "fyi",
+   "headline": "Call Alibaba's Qwen4-Max through Vercel AI Gateway with one API key: no provider account, automatic fallbacks, spend tracking, and traces…",
+   "whatChanged": "Request web-grounded decisions from Parallel through Vercel AI Gateway with one API key, shared budgets, request logs, and cited sources Choose a stack and work through the decisions behind it, with curated documentation, guides, templates, and courses to help you build.",
+   "whoIsAffected": "Teams using Vercel day to day.",
+   "nextStep": "Skim the Vercel change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "sourceUrl": "https://vercel.com/changelog",
+   "sourceLabel": "Vercel changelog page",
+   "detectedAt": "2026-11-16"
+  }
+ },
+ {
+  "origin": "live-diff",
+  "status": "pending",
+  "item": {
    "id": "chg-20261109-adobe-firefly-product-97005f",
    "vendorId": "adobe-firefly",
    "vendorName": "Adobe Firefly",
