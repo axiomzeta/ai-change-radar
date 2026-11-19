@@ -62,14 +62,15 @@
    "vendorName": "OpenAI",
    "kind": "pricing",
    "severity": "act",
-   "headline": "Activation and eligibility requirements apply. First grant is prorated. Unused credits expire at the end of the applicable billing cycle.…",
-   "whatChanged": "Advanced data privacy with custom data retention policies, encryption at rest and in transit, and no training on your business data by default. Enterprise-level security and controls, including SCIM, EKM, user analytics, domain verification, and role-based access controls",
+   "headline": "Business workspaces get up to $500/month in API credits — activation and eligibility apply",
+   "whatChanged": "OpenAI Business pricing now includes up to $500 per month in API credits per workspace. Activation and eligibility requirements apply, the first grant is prorated, and unused credits expire at the end of the billing cycle; annual Business plans receive credits annually. The benefit can change or be discontinued.",
    "whoIsAffected": "Anyone paying for OpenAI, especially at renewal.",
-   "nextStep": "Open the OpenAI pricing page and re-check your current plan's cost before the next renewal.",
+   "nextStep": "If you pay for a Business plan, check whether your workspace qualifies and claim the credits before the next billing cycle — unused credits expire.",
    "sourceUrl": "https://openai.com/api/pricing/",
    "sourceLabel": "OpenAI pricing page",
    "detectedAt": "2026-11-16"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "live-diff",
@@ -98,14 +99,15 @@
    "vendorName": "OpenAI",
    "kind": "product",
    "severity": "act",
-   "headline": "Released GPT-Image-2.6 Sunburst and GPT-Image-2.6 Flare for image generation and editing, with adjustable complexity, SVG generation, and…",
-   "whatChanged": "Released GPT-Transcribe for accurate file transcription and final transcripts of committed Realtime turns, along with GPT-Live-Transcribe for low-latency streaming transcription. Use GPT-6 Cyber to investigate vulnerabilities, reproduce them in an authorized test environment, and verify fixes. See Daybreak setup before sending your first request.",
+   "headline": "GPT-Image-2.6 Sunburst and Flare released for image generation and editing",
+   "whatChanged": "Released November 4, GPT-Image-2.6 Sunburst and GPT-Image-2.6 Flare handle image generation and editing, with adjustable complexity, SVG generation, and animated GIF generation. Markup-guided editing was added for supported GPT-Image-2.5 and 2.6 models.",
    "whoIsAffected": "Teams using OpenAI day to day.",
-   "nextStep": "Skim the OpenAI change and decide whether it touches your workflows; ignore it if it doesn't.",
+   "nextStep": "Skim the image generation guide and decide whether Sunburst or Flare touches your workflows; ignore it if it doesn't.",
    "sourceUrl": "https://platform.openai.com/docs/changelog",
    "sourceLabel": "OpenAI changelog page",
    "detectedAt": "2026-11-16"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "live-diff",
@@ -422,14 +424,15 @@
    "vendorName": "GitHub Copilot",
    "kind": "deprecation",
    "severity": "act",
-   "headline": "Upcoming deprecation of selected GitHub Copilot models in December",
-   "whatChanged": "GitHub Enterprise Server support in the GitHub Copilot app GitHub App support for Enterprise Copilot seat management",
+   "headline": "Six Copilot models retire December 14 — Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash and more",
+   "whatChanged": "On December 14, 2026 GitHub deprecates six models across all Copilot experiences: Claude Fable 5 to Fable 5.2, Claude Haiku 4.5 to Haiku 5.5, Gemini 3.8 Flash to Gemini 4 Hydrogen, Gemini 4 Argon to Gemini 4 Carbon, Grok 4.6 to Grok 4.7, and Kimi K3 (replacement TBA). Haiku 4.5 stays available for individual annual subscribers.",
    "whoIsAffected": "Anyone pinned to older GitHub Copilot features, models, or API versions.",
-   "nextStep": "Find where you use the retiring GitHub Copilot item and schedule the switch before the cutoff date.",
+   "nextStep": "Find where you use any of the six retiring models and switch to the suggested alternative before December 14.",
    "sourceUrl": "https://github.blog/changelog/label/copilot/",
    "sourceLabel": "GitHub Copilot changelog page",
    "detectedAt": "2026-11-16"
-  }
+  },
+  "polished": true
  },
  {
   "origin": "live-diff",
