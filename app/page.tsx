@@ -166,7 +166,7 @@ export default function HomePage() {
               <h3>AZxAI Navigator</h3>
               <p>Decide, assign, and track the response inside your AI operations.</p>
               <p style={{ marginTop: 14 }}>
-                <a className="button-ghost" href="https://azxai-navigator.onrender.com" target="_blank" rel="noreferrer">
+                <a className="button-ghost" href="https://azxai-navigator-wyea.onrender.com" target="_blank" rel="noreferrer">
                   Open AZxAI Navigator →
                 </a>
               </p>

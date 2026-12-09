@@ -35,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <Link href="/sample">Sample brief</Link>
                 <Link href="/#pricing">Pricing</Link>
                 <Link href="/#coverage">Coverage</Link>
-                <a href="https://azxai-navigator.onrender.com" target="_blank" rel="noreferrer">Navigator</a>
+                <a href="https://azxai-navigator-wyea.onrender.com" target="_blank" rel="noreferrer">Navigator</a>
               </nav>
               <Link href="/onboarding" className="cta-button">
                 Start tracking
